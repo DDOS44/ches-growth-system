@@ -1,0 +1,4 @@
+scrapling[fetchers]>=0.5
+curl_cffi>=0.7
+beautifulsoup4>=4.12
+Pillow>=10

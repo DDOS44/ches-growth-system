@@ -1,0 +1,95 @@
+Bid Number/बोली मांक ( बड सं या) :
+ GEM/2023/B/3647208
+ Dated/ दनांक : 14-07-2023
+ Bid Document/ बड द तावेज़
+ Bid Details/ बड ववरण
+Bid End Date/Time/ बड बंद होने क तार ख/समय 26-07-2023 19:00:00
+Bid Opening Date/Time/ बड खुलने क
+ 26-07-2023 19:30:00
+तार ख/समय
+Bid Offer Validity (From End Date)/ बड पेशकश
+ 90 (Days)
+वैधता (बंद होने क तार ख से)
+Ministry/State Name/मं ालय/रा य का नाम Uttar Pradesh
+ Medical Health And Family Welfare Department Uttar
+Department Name/ वभाग का नाम
+ Pradesh
+Organisation Name/संगठन का नाम Uttar Pradesh Aids Control Society
+Office Name/कायालय का नाम 7th Floor Mandi Parishad Bhawan 16 Ap Sen Road Lko
+ Event or Seminar or Workshop or Exhibition or Expo
+Item Category/मद केटे गर
+ Management Service
+Contract Period/अनुबंध अविध 7 Month(s) 21 Day(s)
+Minimum Average Annual Turnover of the
+bidder (For 3 Years)/ बडर का यूनतम औसत 30 Lakh (s)
+वा षक टनओवर (3 वष का)
+Years of Past Experience Required for
+same/similar service/उ ह ं/समान सेवाओं के िलए 3 Year (s)
+अपे त वगत अनुभव के वष
+Past Experience of Similar Services
+required/इसी तरह क सेवाओं का पछला आव यक Yes
+अनुभव है
+MSE Exemption for Years of Experience and
+ No
+Turnover/ अनुभव के वष से एमएसई छूट
+Startup Exemption for Years of Experience
+ No
+and Turnover/ अनुभव के वष से टाटअप छूट
+ Experience Criteria,Bidder Turnover,Certificate (Requested
+ in ATC)
+Document required from seller/ व े ता से मांगे *In case any bidder is seeking exemption from Experience /
+गए द तावेज़ Turnover Criteria, the supporting documents to prove his
+ eligibility for exemption must be uploaded for evaluation by
+ the buyer
+Bid to RA enabled/ बड से रवस नीलामी स य कया No
+ 1/6
+ Bid Details/ बड ववरण
+ Type of Bid/ बड का कार Two Packet Bid
+ Time allowed for Technical Clarifications
+ during technical evaluation/तकनीक मू यांकन के 2 Days
+ दौरान तकनीक प ीकरण हे तु अनुमत समय
+ Estimated Bid Value/अनुमािनत बड मू य 2948200
+ Evaluation Method/मू यांकन प ित Total value wise evaluation
+EMD Detail/ईएमड ववरण
+ Advisory Bank/एडवाईजर बक Bank Of Baroda
+ EMD Amount/ईएमड रािश 60000
+ePBG Detail/ईपीबीजी ववरण
+ Advisory Bank/एडवाइजर बक Bank Of Baroda
+ ePBG Percentage(%)/ईपीबीजी ितशत (%) 5.00
+ Duration of ePBG required (Months)/ईपीबीजी क
+ 9
+ अपे त अविध (मह ने).
+(a). EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the
+relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service
+Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this
+Policy./जेम क शत के अनुसार ईएमड छूट के इ छुक बडर को संबंिधत केटे गर के िलए बड के साथ वैध समिथत द तावेज़ तुत करने है ।
+एमएसई केटे गर के अंतगत केवल व तुओं के िलए विनमाता तथा सेवाओं के िलए सेवा दाता ईएमड से छूट के पा ह। यापा रय को इस नीित के
+दायरे से बाहर रखा गया है ।
+(b). EMD & Performance security should be in favour of Beneﬁciary, wherever it is applicable./ईएमड और संपादन
+जमानत रािश, जहां यह लागू होती है , लाभाथ के प म होनी चा हए।
+Beneficiary/लाभाथ :
+Project Director, Uttar Pradesh State AIDS Control Society
+7th Floor Mandi Parishad Bhawan 16 AP Sen Road Lko, Medical Health and Family Welfare Department Uttar
+Pradesh, Uttar Pradesh Aids Control Society,
+(Amrita Soni)
+Splitting/ वभाजन
+Bid splitting not applied/बोली वभाजन लागू नह ं कया गया.
+MII Compliance/एमआईआई अनुपालन
+ MII Compliance/एमआईआई अनुपालन Yes
+ 2/6
+MSE Purchase Preference/एमएसई खर द वर यता
+ MSE Purchase Preference/एमएसई खर द वर यता No
+1. The minimum average annual financial turnover of the bidder during the last three years, ending on 31st
+March of the previous financial year, should be as indicated above in the bid document. Documentary evidence in
+the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant /
+Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the
+date of constitution / incorporation of the bidder is less than 3-year-old, the average turnover in respect of the
+completed financial years after the date of constitution shall be taken into account for this criteria.
+2. Years of Past Experience required: The bidder must have experience for number of years as indicated above in
+bid document (ending month of March prior to the bid opening) of providing similar type of services to any
+Central / State Govt Organization / PSU / Public Listed Company. Copies of relevant contracts / orders to be
+uploaded along with bid in support of having provided services during each of the Financial year.
+3. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and
+for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc.
+This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any
+impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of

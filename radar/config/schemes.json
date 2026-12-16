@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "note": "Round 6 S7 channel 3 seed: public government and programme pages whose NGO-facing rules we want to track. NO facts are typed here: each page is read weekly, a model call fills the record and Python checks every quote. Add deeper guideline pages (PDFs) by hand or forward them with `python -m tradar.add_link` (a scheme found there is adopted automatically).",
+ "schemes": [
+  {
+   "id": "tb_central_division",
+   "name": "Central TB Division (PM TB Mukt Bharat Abhiyaan, Ni-kshay Mitra)",
+   "body": "MoHFW",
+   "urls": [
+    {
+     "url": "https://tbcindia.mohfw.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "naco",
+   "name": "NACO (National AIDS Control Organisation): NGO partnership",
+   "body": "MoHFW",
+   "urls": [
+    {
+     "url": "https://naco.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "nhm",
+   "name": "National Health Mission",
+   "body": "MoHFW",
+   "urls": [
+    {
+     "url": "https://nhm.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "nmba",
+   "name": "Nasha Mukt Bharat Abhiyaan (NAPDDR)",
+   "body": "MoSJE",
+   "urls": [
+    {
+     "url": "https://nmba.dosje.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "depwd",
+   "name": "Department of Empowerment of Persons with Disabilities: schemes",
+   "body": "MoSJE",
+   "urls": [
+    {
+     "url": "https://disabilityaffairs.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://grants.depwd.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "wcd",
+   "name": "Ministry of Women and Child Development: schemes",
+   "body": "MWCD",
+   "urls": [
+    {
+     "url": "https://wcd.nic.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "ngo_darpan",
+   "name": "NGO Darpan (NITI Aayog) registry",
+   "body": "NITI Aayog",
+   "urls": [
+    {
+     "url": "https://ngodarpan.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "dpe",
+   "name": "Department of Public Enterprises: CSR",
+   "body": "MoF",
+   "urls": [
+    {
+     "url": "https://dpe.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ]
+  },
+  {
+   "id": "myscheme",
+   "name": "myScheme (all-ministry scheme search): grant-in-aid to voluntary organisations (SC, ST, OBC)",
+   "body": "myScheme / MSJE / Tribal Affairs",
+   "urls": [
+    {
+     "url": "https://www.myscheme.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.myscheme.gov.in/schemes/sgiavoowsc",
+     "role": "scheme_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.myscheme.gov.in/schemes/sgiavowwst",
+     "role": "scheme_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.myscheme.gov.in/schemes/avowwobc",
+     "role": "scheme_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "added": "2026-12-02 round 7 item 9: URL verified live in the real browser (HTTP 200, certificate checks ON, 3,000+ characters of text)"
+  },
+  {
+   "id": "tribal_ngo",
+   "name": "Ministry of Tribal Affairs: NGO grants (grant-in-aid to voluntary organisations)",
+   "body": "Tribal Affairs",
+   "urls": [
+    {
+     "url": "https://ngo.tribal.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://tribal.nic.in/NGO.aspx",
+     "role": "scheme_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "added": "2026-12-02 round 7 item 9: URL verified live in the real browser (HTTP 200, certificate checks ON, 3,000+ characters of text)"
+  },
+  {
+   "id": "mowcd_shakti",
+   "name": "MoWCD: Mission Shakti and other NGO schemes",
+   "body": "MoWCD",
+   "urls": [
+    {
+     "url": "https://wcd.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://missionshakti.wcd.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "added": "2026-12-02 round 7 item 9: URL verified live in the real browser (HTTP 200, certificate checks ON, 3,000+ characters of text)"
+  },
+  {
+   "id": "minority_affairs",
+   "name": "Ministry of Minority Affairs: schemes",
+   "body": "Minority Affairs",
+   "urls": [
+    {
+     "url": "https://www.minorityaffairs.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "added": "2026-12-02 round 7 item 9: URL verified live in the real browser (HTTP 200, certificate checks ON, 3,000+ characters of text)"
+  },
+  {
+   "id": "delhi_sacs",
+   "name": "Delhi State AIDS Control Society (targeted-intervention NGO calls)",
+   "body": "NACO / Delhi SACS",
+   "urls": [
+    {
+     "url": "https://dsacs.delhi.gov.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "added": "2026-12-02 round 7 item 9: URL verified live in the real browser (HTTP 200, certificate checks ON, 3,000+ characters of text)"
+  },
+  {
+   "id": "pib_releases",
+   "name": "PIB: all press releases (scheme launches, NGO calls)",
+   "body": "PIB",
+   "urls": [
+    {
+     "url": "https://pib.gov.in/allRel.aspx",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "added": "2026-12-02 round 7 item 9: URL verified live in the real browser (HTTP 200, certificate checks ON, 3,000+ characters of text)"
+  }
+ ]
+}

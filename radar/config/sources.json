@@ -1,0 +1,1842 @@
+[
+ {
+  "pid": "993ba4df",
+  "source_id": "993ba4df",
+  "url": "https://ngobox.org/rfp_eoi_listing.php",
+  "name": "NGOBOX RFP & EOI Directory",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "993ba4df_d20b210",
+  "source_id": "993ba4df",
+  "url": "https://ngobox.org/grant_announcement_listing.php",
+  "name": "NGOBOX RFP & EOI Directory",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "993ba4df_d22875e",
+  "source_id": "993ba4df",
+  "url": "https://ngobox.org/full_rfp_eoi_Request-for-Proposal-(RFP)-for-Impact-Assessment-TITAN_19907",
+  "name": "NGOBOX RFP & EOI Directory",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "retired": true,
+  "note": "23 Nov round 3: this is ONE RFP's detail page (TITAN impact assessment, NGOBOX 19907), not a listing; its sidebar grants got the TITAN url as their source url (Erase Indifference mix-up). The NGOBOX listings 993ba4df + 993ba4df_d20b210 cover them."
+ },
+ {
+  "pid": "b05a0ecd",
+  "source_id": "b05a0ecd",
+  "url": "https://devnetjobsindia.org/rfp_assignments.aspx",
+  "name": "DevNetJobsIndia RFP & Assignments",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "b05a0ecd_dbc295c",
+  "source_id": "b05a0ecd",
+  "url": "https://devnetjobsindia.org/standard_jobs.aspx",
+  "name": "DevNetJobsIndia RFP & Assignments",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6908f034",
+  "source_id": "6908f034",
+  "url": "https://www.dosje.gov.in/tenders/",
+  "name": "Department of Social Justice and Empowerment - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6908f034_d3094ca",
+  "source_id": "6908f034",
+  "url": "https://www.dosje.gov.in/circulars-notifications/",
+  "name": "Department of Social Justice and Empowerment - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6908f034_dc69dae",
+  "source_id": "6908f034",
+  "url": "https://www.dosje.gov.in/archives/",
+  "name": "Department of Social Justice and Empowerment - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/tenders",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d0028ad",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/call-for-proposals",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d0074b9",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/circulars",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d067521",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/tenders?page=4",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d0d4ae1",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/icmr-bulletin",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d12e591",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/circulars?page=4",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d3c0c81",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/circulars?page=2",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d3f326e",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/extramural-grants",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "48373976_d7e84bf",
+  "source_id": "48373976",
+  "url": "https://www.icmr.gov.in/tenders?page=3",
+  "name": "Indian Council of Medical Research - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "04fedbb5",
+  "source_id": "04fedbb5",
+  "url": "https://nhsrcindia.org/tenders",
+  "name": "National Health Systems Resource Centre - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "04fedbb5_d32ac1e",
+  "source_id": "04fedbb5",
+  "url": "https://nhsrcindia.org/tender-archive",
+  "name": "National Health Systems Resource Centre - Tenders",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "cc1013a1",
+  "source_id": "cc1013a1",
+  "url": "https://www.samsstc.com/rfp-tender",
+  "name": "SAMS-STC RFP & Tender Hub",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "cc1013a1_d292463",
+  "source_id": "cc1013a1",
+  "url": "https://www.samsstc.com/rfp-tender/rfp-list?Query=education",
+  "name": "SAMS-STC RFP & Tender Hub",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "cc1013a1_de76e50",
+  "source_id": "cc1013a1",
+  "url": "https://www.samsstc.com/rfp-tender/rfp-list",
+  "name": "SAMS-STC RFP & Tender Hub",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/category/rfps-eois-for-ngos-in-india/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9_d071cd6",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/category/rfps-eois-for-ngos-in-india/page/2/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9_d4a7108",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/tag/ngo-empanelment/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9_d7b1232",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/tag/rfp-for-ngos/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9_d828784",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/tag/maharashtra-rfp/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9_d8c0f49",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/tag/unicef-rfp-2026/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "170d0ac9_dadf874",
+  "source_id": "170d0ac9",
+  "url": "https://ngoportal.org/tag/eoi-for-ngos/",
+  "name": "NGOportal India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bad0ea74",
+  "source_id": "bad0ea74",
+  "url": "https://india.unfpa.org/en/call-for-submissions",
+  "name": "UNFPA India",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "4e5c6b0b",
+  "source_id": "4e5c6b0b",
+  "url": "http://procurement-notices.undp.org",
+  "name": "UNDP Procurement Notices",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "4de874bb",
+  "source_id": "4de874bb",
+  "url": "https://dsacs.delhi.gov.in/notifications",
+  "name": "Delhi State AIDS Control Society (DSACS)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "4de874bb_d8b4902",
+  "source_id": "4de874bb",
+  "url": "https://dsacs.delhi.gov.in/notifications?page=1",
+  "name": "Delhi State AIDS Control Society (DSACS)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "4de874bb_dd2b988",
+  "source_id": "4de874bb",
+  "url": "https://dsacs.delhi.gov.in/notifications/archive",
+  "name": "Delhi State AIDS Control Society (DSACS)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "2a01123d",
+  "source_id": "2a01123d",
+  "url": "http://www.edudel.nic.in/edu/tenders.html",
+  "name": "Directorate of Education, Delhi",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/tenders",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce_d3641c7",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/tenders/archive",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce_d6ad295",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/tenders?page=1",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce_d6ec71c",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/wcd/grant-aid-schemes-0",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce_da535ab",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/circulars-orders?page=2",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce_dc9a46d",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/wcd/delhi-grants-rules-vac-gia",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "652533ce_de2236c",
+  "source_id": "652533ce",
+  "url": "https://wcd.delhi.gov.in/circulars-orders",
+  "name": "Department of Women and Child Development, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "032ee61b",
+  "source_id": "032ee61b",
+  "url": "https://dcw.delhi.gov.in/advertisement",
+  "name": "Delhi Commission for Women",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "032ee61b_d0b2382",
+  "source_id": "032ee61b",
+  "url": "https://dcw.delhi.gov.in/tenders",
+  "name": "Delhi Commission for Women",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "032ee61b_d765a06",
+  "source_id": "032ee61b",
+  "url": "https://dcw.delhi.gov.in/",
+  "name": "Delhi Commission for Women",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "032ee61b_da4213d",
+  "source_id": "032ee61b",
+  "url": "https://dcw.delhi.gov.in/circulars",
+  "name": "Delhi Commission for Women",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bdcd60d0",
+  "source_id": "bdcd60d0",
+  "url": "https://delhishelterboard.in/main/?page_id=2809",
+  "name": "Delhi Urban Shelter Improvement Board (DUSIB)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bdcd60d0_d244012",
+  "source_id": "bdcd60d0",
+  "url": "https://delhishelterboard.in/main/?p=7124",
+  "name": "Delhi Urban Shelter Improvement Board (DUSIB)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bdcd60d0_d511363",
+  "source_id": "bdcd60d0",
+  "url": "https://delhishelterboard.in/main/?p=5414",
+  "name": "Delhi Urban Shelter Improvement Board (DUSIB)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bdcd60d0_d59b7d3",
+  "source_id": "bdcd60d0",
+  "url": "https://delhishelterboard.in/main/?p=4811",
+  "name": "Delhi Urban Shelter Improvement Board (DUSIB)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bdcd60d0_d5b276f",
+  "source_id": "bdcd60d0",
+  "url": "https://delhishelterboard.in/main/?p=6240",
+  "name": "Delhi Urban Shelter Improvement Board (DUSIB)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "bdcd60d0_dcdf2e6",
+  "source_id": "bdcd60d0",
+  "url": "https://delhishelterboard.in/main/?p=4965",
+  "name": "Delhi Urban Shelter Improvement Board (DUSIB)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "087a63e2",
+  "source_id": "087a63e2",
+  "url": "https://mcdonline.nic.in/portal",
+  "name": "Municipal Corporation of Delhi (MCD)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0f2ed576",
+  "source_id": "0f2ed576",
+  "url": "https://dshm.delhi.gov.in/",
+  "name": "Delhi State Health Mission (DSHM)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d0b881d",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders?page=3",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d23fa2f",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/health/archive",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d430f65",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders?page=1",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d59e320",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders?page=4",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d60f654",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders/archive",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d6582bd",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders?page=2",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d89d704",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/tenders?page=44",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0cda6059_d9ca436",
+  "source_id": "0cda6059",
+  "url": "https://health.delhi.gov.in/health/grant-aid-health-and-family-welfare",
+  "name": "Department of Health & Family Welfare, GNCTD",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "a82af415",
+  "source_id": "a82af415",
+  "url": "https://mcchandigarh.gov.in/Pageview1.aspx?id=F894POSAAJOFXGyOxcdsag==&t=146",
+  "name": "Municipal Corporation Chandigarh (MCC)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "a82af415_da205e0",
+  "source_id": "a82af415",
+  "url": "https://mcchandigarh.gov.in/Pageview1.aspx?id=/F1k8NZSGZEMOtMKOGnM5g==&t=196",
+  "name": "Municipal Corporation Chandigarh (MCC)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "a82af415_dc686df",
+  "source_id": "a82af415",
+  "url": "https://mcchandigarh.gov.in/Pageview1.aspx?id=4Dn+RkXl+94aFqcrFAf5Gg==&t=182",
+  "name": "Municipal Corporation Chandigarh (MCC)",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/tenders",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_d662eef",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/social/grant-aid-voluntary-organization",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_d6a5270",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/circulars-orders/3",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_d6d112b",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/archived/tenders?page=2",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_d71d3e7",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/archived/tenders",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_dcb15f6",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/archived/tenders?page=3",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_dce5e77",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/circulars-orders/3?page=4",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_dcfef07",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/circulars-orders/3?page=3",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "44381e8b_dd55b58",
+  "source_id": "44381e8b",
+  "url": "https://socialwelfare.delhi.gov.in/circulars-orders/3?page=2",
+  "name": "Department of Social Welfare, Delhi",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0b196998",
+  "source_id": "0b196998",
+  "url": "https://dcpcr.delhi.gov.in/tenders",
+  "name": "Delhi Commission for Protection of Child Rights (DCPCR)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0b196998_d04e394",
+  "source_id": "0b196998",
+  "url": "https://dcpcr.delhi.gov.in/circulars-orders",
+  "name": "Delhi Commission for Protection of Child Rights (DCPCR)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0b196998_d433bee",
+  "source_id": "0b196998",
+  "url": "https://dcpcr.delhi.gov.in/dcpcr/empanelment",
+  "name": "Delhi Commission for Protection of Child Rights (DCPCR)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "0b196998_dc6250b",
+  "source_id": "0b196998",
+  "url": "https://dcpcr.delhi.gov.in/dcpcr/rfps-tenders",
+  "name": "Delhi Commission for Protection of Child Rights (DCPCR)",
+  "region": "Delhi",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3eb92e41",
+  "source_id": "3eb92e41",
+  "url": "https://nhmharyana.gov.in/page.aspx?id=125",
+  "name": "National Health Mission Haryana - Tenders",
+  "region": "Haryana",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "40564ac8",
+  "source_id": "40564ac8",
+  "url": "https://haryanahealth.gov.in/notice-category/news/",
+  "name": "Department of Health Haryana - News and Notices",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "40564ac8_d9e3f46",
+  "source_id": "40564ac8",
+  "url": "https://haryanahealth.gov.in/notice-category/news/page/2",
+  "name": "Department of Health Haryana - News and Notices",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "40564ac8_deffb34",
+  "source_id": "40564ac8",
+  "url": "https://haryanahealth.gov.in/notice-category/news/page/3",
+  "name": "Department of Health Haryana - News and Notices",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "42a98754",
+  "source_id": "42a98754",
+  "url": "http://hsspp.in/Notices.aspx",
+  "name": "Samagra Shiksha Haryana (HSSPP) - Notices & Tenders",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "95484370",
+  "source_id": "95484370",
+  "url": "https://wcdhry.gov.in/advertisements/",
+  "name": "Women and Child Development Department Haryana - Advertisements",
+  "region": "Haryana",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "822d490b",
+  "source_id": "822d490b",
+  "url": "https://socialjusticehry.gov.in/notifications-orders/",
+  "name": "Social Justice, Empowerment, Welfare of SCs & BCs and Antyodaya (SEWA) Haryana - Notifications & Orders",
+  "region": "Haryana",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e726da4c",
+  "source_id": "e726da4c",
+  "url": "https://karnal.gov.in/notice_category/tenders/",
+  "name": "District Karnal - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e726da4c_d22587d",
+  "source_id": "e726da4c",
+  "url": "https://karnal.gov.in/past-notices/tenders/page/3",
+  "name": "District Karnal - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e726da4c_d22eedf",
+  "source_id": "e726da4c",
+  "url": "https://karnal.gov.in/past-notices/tenders",
+  "name": "District Karnal - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e726da4c_d84bca4",
+  "source_id": "e726da4c",
+  "url": "https://karnal.gov.in/notice_category/tenders/page/2/",
+  "name": "District Karnal - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e726da4c_dc14091",
+  "source_id": "e726da4c",
+  "url": "https://karnal.gov.in/notice_category/notice/",
+  "name": "District Karnal - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e726da4c_de4e04a",
+  "source_id": "e726da4c",
+  "url": "https://karnal.gov.in/past-notices/tenders/page/2",
+  "name": "District Karnal - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "789b0747",
+  "source_id": "789b0747",
+  "url": "https://rohtak.gov.in/notice_category/tenders/",
+  "name": "District Rohtak - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "789b0747_d17e985",
+  "source_id": "789b0747",
+  "url": "https://rohtak.gov.in/past-notices/tenders",
+  "name": "District Rohtak - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "789b0747_dc98fb3",
+  "source_id": "789b0747",
+  "url": "https://rohtak.gov.in/past-notices/tenders/page/2",
+  "name": "District Rohtak - Tenders Portal",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "c61c94b0",
+  "source_id": "c61c94b0",
+  "url": "https://noidaauthorityonline.in/en/page/eoi-rfp",
+  "name": "Noida Authority - EOI / RFP Portal",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "c61c94b0_d349f2b",
+  "source_id": "c61c94b0",
+  "url": "https://noidaauthorityonline.in/en/page/en/tenders?cd=OAA1AA%3D%3D",
+  "name": "Noida Authority - EOI / RFP Portal",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "96573cd4",
+  "source_id": "96573cd4",
+  "url": "https://gbnagar.nic.in/notice_category/tenders/",
+  "name": "District Gautam Buddha Nagar Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "96573cd4_d1bed9a",
+  "source_id": "96573cd4",
+  "url": "https://gbnagar.nic.in/past-notices/tenders/page/4",
+  "name": "District Gautam Buddha Nagar Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "96573cd4_d3b21eb",
+  "source_id": "96573cd4",
+  "url": "https://gbnagar.nic.in/past-notices/tenders/page/5",
+  "name": "District Gautam Buddha Nagar Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "96573cd4_d8b953c",
+  "source_id": "96573cd4",
+  "url": "https://gbnagar.nic.in/past-notices/tenders",
+  "name": "District Gautam Buddha Nagar Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "96573cd4_de6c164",
+  "source_id": "96573cd4",
+  "url": "https://gbnagar.nic.in/past-notices/tenders/page/2",
+  "name": "District Gautam Buddha Nagar Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "96573cd4_de85ce5",
+  "source_id": "96573cd4",
+  "url": "https://gbnagar.nic.in/past-notices/tenders/page/3",
+  "name": "District Gautam Buddha Nagar Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f3b040e2",
+  "source_id": "f3b040e2",
+  "url": "https://meerut.nic.in/notice_category/tenders/",
+  "name": "District Meerut Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f3b040e2_d1bd978",
+  "source_id": "f3b040e2",
+  "url": "https://meerut.nic.in/past-notices/tenders",
+  "name": "District Meerut Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f3b040e2_d41ea61",
+  "source_id": "f3b040e2",
+  "url": "https://meerut.nic.in/past-notices/tenders/page/4",
+  "name": "District Meerut Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f3b040e2_d9165ff",
+  "source_id": "f3b040e2",
+  "url": "https://meerut.nic.in/past-notices/tenders/page/5",
+  "name": "District Meerut Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f3b040e2_da562e7",
+  "source_id": "f3b040e2",
+  "url": "https://meerut.nic.in/past-notices/tenders/page/3",
+  "name": "District Meerut Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f3b040e2_dbe29c7",
+  "source_id": "f3b040e2",
+  "url": "https://meerut.nic.in/past-notices/tenders/page/2",
+  "name": "District Meerut Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "ac084924",
+  "source_id": "ac084924",
+  "url": "https://nagarnigamagra.com/tenders/",
+  "name": "Agra Nagar Nigam Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "69483de4",
+  "source_id": "69483de4",
+  "url": "http://www.rsacs.in/",
+  "name": "Rajasthan State AIDS Control Society",
+  "region": "Rajasthan",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "91c1b732",
+  "source_id": "91c1b732",
+  "url": "https://rajsmsa.rajasthan.gov.in/public/Default.aspx",
+  "name": "Rajasthan Council of School Education (Samagra Shiksha)",
+  "region": "Rajasthan",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "9e361e13",
+  "source_id": "9e361e13",
+  "url": "https://sje.rajasthan.gov.in/searchDocuments.aspx?doctype=8",
+  "name": "Department of Social Justice and Empowerment Tenders",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "9e361e13_da58b60",
+  "source_id": "9e361e13",
+  "url": "http://sje.rajasthan.gov.in/searchDocuments.aspx?doctype=8",
+  "name": "Department of Social Justice and Empowerment Tenders",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6ef34591",
+  "source_id": "6ef34591",
+  "url": "https://www.jaipurmc.org/Presentation/Others/JTender.aspx",
+  "name": "Municipal Corporation Jaipur (Nagar Nigam)",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6ef34591_d1246af",
+  "source_id": "6ef34591",
+  "url": "https://www.jaipurmc.org/Presentation/AboutMcjaipur/MstPdfViewer.aspx?Pageid=6&PdfName=Tender_17625_jmc31xenkpz.pdf&Header=NIT/Tender",
+  "name": "Municipal Corporation Jaipur (Nagar Nigam)",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6ef34591_d7357d5",
+  "source_id": "6ef34591",
+  "url": "https://www.jaipurmc.org/Presentation/AboutMcjaipur/MstPdfViewer.aspx?Pageid=6&PdfName=Tender_17626_jmc32xenkpz.pdf&Header=NIT/Tender",
+  "name": "Municipal Corporation Jaipur (Nagar Nigam)",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6ef34591_d9b3d62",
+  "source_id": "6ef34591",
+  "url": "https://www.jaipurmc.org/Presentation/AboutMcjaipur/MstPdfViewer.aspx?Pageid=6&PdfName=Tender_17627_JMC33XENKPZ.pdf&Header=NIT/Tender",
+  "name": "Municipal Corporation Jaipur (Nagar Nigam)",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6ef34591_ddd4600",
+  "source_id": "6ef34591",
+  "url": "https://www.jaipurmc.org/Presentation/AboutMcjaipur/MstPdfViewer.aspx?Pageid=6&PdfName=Tender_17628_jmc50xensnz.pdf&Header=NIT/Tender",
+  "name": "Municipal Corporation Jaipur (Nagar Nigam)",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6ef34591_de503c2",
+  "source_id": "6ef34591",
+  "url": "https://www.jaipurmc.org/Presentation/AboutMcjaipur/MstPdfViewer.aspx?Pageid=6&PdfName=Tender_17624_jmc30xenkpz.pdf&Header=NIT/Tender",
+  "name": "Municipal Corporation Jaipur (Nagar Nigam)",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "4eff5405",
+  "source_id": "4eff5405",
+  "url": "https://nhm.punjab.gov.in/nhmwebsite/tender.php",
+  "name": "National Health Mission (NHM) Punjab",
+  "region": "Punjab",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "c30d5431",
+  "source_id": "c30d5431",
+  "url": "https://punjabsacs.punjab.gov.in/?q=content/tenders-quotation",
+  "name": "Punjab State AIDS Control Society (PSACS)",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "6266c709",
+  "source_id": "6266c709",
+  "url": "https://health.punjab.gov.in/?q=node/966",
+  "name": "Department of Health and Family Welfare Punjab",
+  "region": "Punjab",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "7f87e0ff",
+  "source_id": "7f87e0ff",
+  "url": "http://www.ssapunjab.org/subpages/instructions.html",
+  "name": "Department of School Education Punjab / Samagra Shiksha",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_d07fc1f",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/news-press-releases",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_d0c05cf",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders?page=3",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_d220712",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders?page=6",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_d526aaa",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders?page=2",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_d5498a3",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders?page=4",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_dbc4839",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders?page=1",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_ddf29c5",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/tenders-archive",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "3e3a7856_df37c44",
+  "source_id": "3e3a7856",
+  "url": "https://sswcd.punjab.gov.in/en/circulars",
+  "name": "Department of Social Security and Women & Child Development Punjab",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "a5be6562",
+  "source_id": "a5be6562",
+  "url": "https://mcjalandhar.in/tender/",
+  "name": "Municipal Corporation Jalandhar",
+  "region": "Punjab",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "5ffedbcd",
+  "source_id": "5ffedbcd",
+  "url": "https://sacshp.org/tender-notifications",
+  "name": "Himachal Pradesh State AIDS Control Society (HPSACS)",
+  "region": "Punjab",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "a34ef4d9",
+  "source_id": "a34ef4d9",
+  "url": "http://esomsa.hp.gov.in/?q=tenders",
+  "name": "Directorate for Empowerment of SCs, OBCs, Minorities & Specially Abled (ESOMSA) HP",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "1aa33b16",
+  "source_id": "1aa33b16",
+  "url": "https://socialwelfare.uk.gov.in/",
+  "name": "Department of Social Welfare Uttarakhand",
+  "region": "Uttarakhand",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "1aa33b16_de4b958",
+  "source_id": "1aa33b16",
+  "url": "https://socialwelfare.uk.gov.in/news/",
+  "name": "Department of Social Welfare Uttarakhand",
+  "region": "Uttarakhand",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "5e0a0a30",
+  "source_id": "5e0a0a30",
+  "url": "https://sha.uk.gov.in/CMS/QuickMenu?MENU=TENDER",
+  "name": "State Health Authority Uttarakhand (SHA)",
+  "region": "Uttarakhand",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "d1738dba",
+  "source_id": "d1738dba",
+  "url": "https://nhm.uk.gov.in/notice-category/tenders/",
+  "name": "National Health Mission Uttarakhand (NHM)",
+  "region": "Uttarakhand",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "c68ea6ce",
+  "source_id": "c68ea6ce",
+  "url": "https://health.uk.gov.in/notice-category/tenders/",
+  "name": "Department of Medical Health and Family Welfare Uttarakhand",
+  "region": "Uttarakhand",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "e340c971",
+  "source_id": "e340c971",
+  "url": "https://wecd.uk.gov.in/notice-category/tenders/",
+  "name": "Department of Women Empowerment & Child Development Uttarakhand (WECD)",
+  "region": "Uttarakhand",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f30983b2",
+  "source_id": "f30983b2",
+  "url": "https://nhmmp.gov.in/AllTenderAndRFP.aspx",
+  "name": "National Health Mission Madhya Pradesh",
+  "region": "Madhya Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "57845350",
+  "source_id": "57845350",
+  "url": "http://mpsacsb.org.in/pages/tender-list.php",
+  "name": "Madhya Pradesh State AIDS Control Society",
+  "region": "Madhya Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "362abf8a",
+  "source_id": "362abf8a",
+  "url": "https://mpphscl.mp.gov.in/TenderDetail.aspx",
+  "name": "Madhya Pradesh Public Health Services Corporation Limited",
+  "region": "Madhya Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "421e2428",
+  "source_id": "421e2428",
+  "url": "https://www.smartcityindore.org/open-tenders/",
+  "name": "Indore Smart City Development Limited",
+  "region": "Madhya Pradesh",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "f8485bdf",
+  "source_id": "f8485bdf",
+  "url": "https://nhmladakh.in",
+  "name": "National Health Mission UT of Ladakh",
+  "region": "Jammu Kashmir Ladakh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "d704cd0d",
+  "source_id": "d704cd0d",
+  "url": "http://jknhm.com/tender.php",
+  "name": "National Health Mission Jammu & Kashmir - Tenders",
+  "region": "Jammu Kashmir Ladakh",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "731e9138",
+  "source_id": "731e9138",
+  "url": "https://samagrashiksha.jk.gov.in/Tenders.html",
+  "name": "Samagra Shiksha J&K - Tenders & EOIs",
+  "region": "Jammu Kashmir Ladakh",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "035f71a3",
+  "source_id": "035f71a3",
+  "url": "https://wbscps.in/User/tender",
+  "name": "West Bengal State Child Protection Society",
+  "region": "West Bengal",
+  "cadence": "weekly",
+  "chrome": false,
+  "cert": false
+ },
+ {
+  "pid": "c437ffdb",
+  "source_id": "c437ffdb",
+  "url": "https://wcd.gov.in/offerings/tenders",
+  "name": "Ministry of Women and Child Development - Tenders",
+  "region": "",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": true
+ },
+ {
+  "pid": "c437ffdb_d7b52a0",
+  "source_id": "c437ffdb",
+  "url": "https://wcd.gov.in/offerings/tenders/archive",
+  "name": "Ministry of Women and Child Development - Tenders",
+  "region": "",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": true
+ },
+ {
+  "pid": "c437ffdb_dd32f3a",
+  "source_id": "c437ffdb",
+  "url": "https://wcd.gov.in/documents/orders-and-notices",
+  "name": "Ministry of Women and Child Development - Tenders",
+  "region": "",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": true
+ },
+ {
+  "pid": "cc1013a1_de4604c",
+  "source_id": "cc1013a1",
+  "url": "https://www.samsstc.com/rfp-tender/rfp-list?page=2",
+  "name": "SAMS-STC RFP & Tender Hub",
+  "region": "",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "303bb418",
+  "source_id": "303bb418",
+  "url": "https://onepurpos.in/openings/rfps",
+  "name": "OnePurpos",
+  "region": "",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "99db80f4",
+  "source_id": "99db80f4",
+  "url": "https://www.hclfoundation.org/hcltech-grant",
+  "name": "HCLTech Grant Portal",
+  "region": "",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": true
+ },
+ {
+  "pid": "065f376a",
+  "source_id": "065f376a",
+  "url": "https://sbifoundation.in/Request-for-Proposals",
+  "name": "SBI Foundation",
+  "region": "",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "cc8de8b6",
+  "source_id": "cc8de8b6",
+  "url": "https://csrbox.org",
+  "name": "CSRBOX",
+  "region": "",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "retired": true,
+  "retired_reason": "20 Nov 2026: csrbox.org root is a redirect shell to /home/ with no RFP lines (0 in the last good snapshot); it only cost a ~60 s Chrome launch per run and timed out under load (2 runs failed). CSRBOX's RFP links point to ngobox.org/rfp_eoi_listing.php, already watched."
+ },
+ {
+  "pid": "cc8de8b6_d9ba7e9",
+  "source_id": "cc8de8b6",
+  "url": "https://csrbox.org/index.php",
+  "name": "CSRBOX",
+  "region": "",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "changed": "20 Nov 2026: plain HTTP (1.7 s, same RFP lines as Chrome: 6 of 7 in the last snapshot). Chrome took 58 s alone and timed out (status None) when 6 Chrome children ran in parallel."
+ },
+ {
+  "pid": "c4a22734",
+  "source_id": "c4a22734",
+  "url": "https://nhm.up.gov.in/Home/Tenders",
+  "name": "National Health Mission Uttar Pradesh",
+  "region": "Uttar Pradesh",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "f8065874",
+  "source_id": "f8065874",
+  "url": "https://mahilakalyan.up.nic.in/",
+  "name": "Department of Women Welfare Uttar Pradesh",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": true
+ },
+ {
+  "pid": "dfeb4271",
+  "source_id": "dfeb4271",
+  "url": "https://health.rajasthan.gov.in/home",
+  "name": "Medical, Health and Family Welfare Sector Portal",
+  "region": "Rajasthan",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "dfeb4271_dbfae26",
+  "source_id": "dfeb4271",
+  "url": "https://health.rajasthan.gov.in/tender-list/947/0",
+  "name": "Medical, Health and Family Welfare Sector Portal",
+  "region": "Rajasthan",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "9b8789c1",
+  "source_id": "9b8789c1",
+  "url": "https://nhm.hp.gov.in/tender",
+  "name": "National Health Mission (NHM) Himachal Pradesh",
+  "region": "Punjab",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "ef47d47a",
+  "source_id": "ef47d47a",
+  "url": "http://www.samagrashiksha.hp.gov.in/advertisement",
+  "name": "Samagra Shiksha Himachal Pradesh",
+  "region": "Punjab",
+  "cadence": "weekly",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "cf85f9bd",
+  "source_id": "cf85f9bd",
+  "url": "https://www.usacs.org.in/tenders.html",
+  "name": "Uttarakhand State AIDS Control Society (USACS)",
+  "region": "Uttarakhand",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "retired": true,
+  "retired_reason": "20 Nov 2026: usacs.org.in redirects to a hosting suspendedpage.cgi (dead since ~10 Nov). USACS now posts on uktenders.gov.in (org chain 'Project Director (Uttarakhand State AIDS Control Society)'): covered once the e-proc channel reads uktenders."
+ },
+ {
+  "pid": "825e2725",
+  "source_id": "825e2725",
+  "url": "https://www.nagarnigamdehradun.com/tender.php",
+  "name": "Nagar Nigam Dehradun (Dehradun Municipal Corporation)",
+  "region": "Uttarakhand",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "ee19231b",
+  "source_id": "ee19231b",
+  "url": "https://www.wbhealth.gov.in/pages/tender",
+  "name": "Department of Health & Family Welfare West Bengal",
+  "region": "West Bengal",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "ee19231b_d80de1d",
+  "source_id": "ee19231b",
+  "url": "https://www.wbhealth.gov.in/Inner/BranchCategoryCollections/CMS-Notices",
+  "name": "Department of Health & Family Welfare West Bengal",
+  "region": "West Bengal",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false
+ },
+ {
+  "pid": "added-upsacs-news",
+  "source_id": "added-upsacs",
+  "url": "https://upsacs.demoquaeretech.in/Welcome/newslists",
+  "name": "UP State AIDS Control Society (UPSACS)",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "note": "23 Nov round 3: upsacs.up.gov.in serves a certificate for 'localhost' (failed 3 runs). Same pages on the vendor mirror upsacs.demoquaeretech.in with a VALID certificate; certificate checks stay ON (cert=false means verify). Never turn verification off."
+ },
+ {
+  "pid": "added-upsacs-tender",
+  "source_id": "added-upsacs",
+  "url": "https://upsacs.demoquaeretech.in/Welcome/tenderlist",
+  "name": "UP State AIDS Control Society (UPSACS)",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "note": "23 Nov round 3: upsacs.up.gov.in serves a certificate for 'localhost' (failed 3 runs). Same pages on the vendor mirror upsacs.demoquaeretech.in with a VALID certificate; certificate checks stay ON (cert=false means verify). Never turn verification off."
+ },
+ {
+  "pid": "417affbd",
+  "source_id": "417affbd",
+  "url": "https://bsacs.bihar.gov.in/Tender",
+  "name": "Bihar State AIDS Control Society (BSACS)",
+  "region": "Bihar",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "added": "2026-11-20: fix-prompt addendum 17 Nov (live Care Support Centre EOI); plain HTTP read verified"
+ },
+ {
+  "pid": "f821aba0",
+  "source_id": "f821aba0",
+  "url": "https://www.uhsr.ac.in/tenders",
+  "name": "Pt. B.D. Sharma UHS Rohtak / PGIMS - Tenders",
+  "region": "Haryana",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "b0bfcd63",
+  "source_id": "b0bfcd63",
+  "url": "https://haldwaninagarnigam.com/Tender",
+  "name": "Nagar Nigam Haldwani-Kathgodam - Tenders",
+  "region": "Uttarakhand",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "2a8593d1",
+  "source_id": "2a8593d1",
+  "url": "https://www.myhmc.in/tender",
+  "name": "Howrah Municipal Corporation - Tenders",
+  "region": "West Bengal",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "61269638",
+  "source_id": "61269638",
+  "url": "https://delhi.cantt.gov.in/doc_category/tenders/",
+  "name": "Delhi Cantonment Board - Tenders",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "4723f2eb",
+  "source_id": "4723f2eb",
+  "url": "https://nhm.rajasthan.gov.in/pages/sm/tender-list/19265/236/0",
+  "name": "National Health Mission Rajasthan - Tender list",
+  "region": "Rajasthan",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "a5ac83fc",
+  "source_id": "a5ac83fc",
+  "url": "https://wbsapcs.wbhealth.gov.in/tenders/",
+  "name": "West Bengal State AIDS Prevention & Control Society - Tenders",
+  "region": "West Bengal",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "33acaf75",
+  "source_id": "33acaf75",
+  "url": "https://banglarshiksha.wb.gov.in/Frontend/publication",
+  "name": "Banglar Shiksha (Samagra Shiksha WB) - Publications",
+  "region": "West Bengal",
+  "cadence": "daily",
+  "chrome": true,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "4a8ac46b",
+  "source_id": "4a8ac46b",
+  "url": "https://dghs.mohfw.gov.in/vacancy-tenders.php",
+  "name": "Directorate General of Health Services (MoHFW) - Vacancy & Tenders",
+  "region": "Delhi",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: moved off the hand list; probed in the real browser with certificate checks ON, text and dated tender lines read"
+ },
+ {
+  "pid": "18e97b9b",
+  "source_id": "18e97b9b",
+  "url": "https://ghaziabadnagarnigam.in/advertisements-tenders.aspx",
+  "name": "Ghaziabad Nagar Nigam - Advertisements and Tenders",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: alternative address found for the Ghaziabad Nagar Nigam hand-list entry (onlinegnn.com is a tax portal); plain read verified"
+ },
+ {
+  "pid": "a91a0643",
+  "source_id": "a91a0643",
+  "url": "https://ghaziabad.nic.in/en/past-notices/tenders/",
+  "name": "Ghaziabad district - Tenders (past notices)",
+  "region": "Uttar Pradesh",
+  "cadence": "daily",
+  "chrome": false,
+  "cert": false,
+  "added": "2026-12-02 round 7 item 6: alternative address found for the Ghaziabad Nagar Nigam hand-list entry (onlinegnn.com is a tax portal); plain read verified"
+ }
+]

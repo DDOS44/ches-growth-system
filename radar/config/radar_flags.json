@@ -1,0 +1,7 @@
+{
+ "HOLD_SEND_UNTIL_APPROVED": true,
+ "_note": "Every run holds its message (data/outbox/held-<date>.json) until the operator approves one message in the new format. Then set HOLD_SEND_UNTIL_APPROVED to false. Sending a held message: python -m tradar.send_held",
+ "_why": "Safe default for a fresh install: the first runs are held for the operator's yes.",
+ "DISCOVERY_ENABLED": true,
+ "_discovery": "2 Dec 2026 round 8: ON per the round-8 rule (>=30% relevant: live test 42 of 57 = 73.7%, Brave first, Google max 3/day, Bing plain query). Caveat: Brave answered 429 after 3 queries, so 8 of 12 planned queries (all Hindi ones) did not run. Set to false to switch off."
+}

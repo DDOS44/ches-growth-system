@@ -1,0 +1,260 @@
+{
+ "_about": "TEMPLATE. The real file for CHES is ches_facts.json in the private data pack (ask Raghav Bhaiya for the Drive link). Point the radar at it with the environment variable CHES_FACTS_FILE, or copy it to config/ches_facts.json. Every fact needs value, source_doc, source_page_or_line, verified_on, verified_by: the loader refuses a fact without a source. 'not_held' is a valid value.",
+ "facts": {
+  "name": {
+   "value": "FILL",
+   "short": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "entity_type": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "registration_no": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "registered_year": {
+   "value": 0,
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "pan": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "reg_12a": {
+   "value": "FILL",
+   "urn": "FILL",
+   "order_date": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "reg_80g": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "csr1": {
+   "value": "FILL",
+   "letter_date": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "darpan_id": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "gst": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL",
+   "tag_text": "FILL",
+   "note": "FILL"
+  },
+  "fcra": {
+   "value": "FILL",
+   "policy": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "gem_seller": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "msme": {
+   "value": "FILL",
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "turnover_fy2023_24": {
+   "value": 0,
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "turnover_fy2024_25": {
+   "value": 0,
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL",
+   "note": "FILL"
+  },
+  "turnover_fy2025_26": {
+   "value": 0,
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "audited_years": {
+   "value": [],
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "geography": {
+   "value": "FILL",
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "scope_moa": {
+   "value": [],
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL",
+   "note": "FILL"
+  },
+  "record": {
+   "value": [],
+   "dropped_on_resource": [],
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "does_not_do": {
+   "value": [],
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "recent_projects": {
+   "value": [],
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "turnover_three_year_average": {
+   "value": 0,
+   "derived_from": [],
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "empanelments": {
+   "value": [],
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "facilities_run": {
+   "value": [],
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "geography_tiers": {
+   "value": {
+    "home": [],
+    "hindi_belt": [],
+    "outside": []
+   },
+   "rule": "FILL",
+   "not_verified": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL",
+   "ladakh": "FILL"
+  },
+  "recent_activities": {
+   "value": [],
+   "note": "FILL",
+   "fy2024_25_reading": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "ca_certificate_on_request": {
+   "value": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "work_states_documented": {
+   "value": [],
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "epf": {
+   "value": "FILL",
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "esic": {
+   "value": "FILL",
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  },
+  "office_locations": {
+   "value": [],
+   "note": "FILL",
+   "source_doc": "FILL",
+   "source_page_or_line": "FILL",
+   "verified_on": "FILL",
+   "verified_by": "FILL"
+  }
+ },
+ "retired_text": [],
+ "_retired_text_about": "Strings that must never appear in an outgoing message (retired facts). send_held refuses a message containing any of them."
+}

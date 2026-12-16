@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "note": "Round 6 S5 vocabulary bank. English and Hindi (Devanagari). Edit by hand; the weekly matrix is built from these lists and the templates below. The Hindi list is shown to the operator before the first discovery run.",
+ "funder": [
+  "CSR",
+  "corporate social responsibility",
+  "CSR foundation",
+  "CPSE CSR",
+  "PSU CSR",
+  "company foundation",
+  "implementing agency",
+  "NGO partner",
+  "CSR committee",
+  "CSR funding"
+ ],
+ "opportunity": [
+  "call for proposals",
+  "request for proposal",
+  "expression of interest",
+  "applications invited",
+  "invites proposals",
+  "open call",
+  "grant application",
+  "apply for grant",
+  "empanelment of NGOs",
+  "partner NGO selection",
+  "NGOs may apply",
+  "proposal format",
+  "last date to apply",
+  "RFP NGO",
+  "empanelment"
+ ],
+ "theme": [
+  "health camp",
+  "mobile medical unit",
+  "eye camp",
+  "first aid training",
+  "fire safety training",
+  "school health",
+  "tuberculosis",
+  "nutrition",
+  "anaemia",
+  "disability",
+  "women empowerment",
+  "skill development",
+  "awareness campaign",
+  "sanitation",
+  "elderly care",
+  "maternal and child health",
+  "de-addiction",
+  "adolescent health",
+  "training",
+  "health",
+  "awareness",
+  "iec",
+  "skill",
+  "capacity building",
+  "evaluation",
+  "ngos",
+  "research",
+  "assessment",
+  "consultancy",
+  "consultant",
+  "iec activities",
+  "event",
+  "ngo",
+  "skill development training"
+ ],
+ "geo": [
+  "Delhi",
+  "Delhi NCR",
+  "Haryana",
+  "Uttar Pradesh",
+  "Rajasthan",
+  "Punjab",
+  "Gurugram",
+  "Noida",
+  "Ghaziabad",
+  "pan India",
+  "aspirational districts"
+ ],
+ "year": [
+  "2026-27",
+  "2027-28",
+  "FY 2026-27",
+  "FY 2027-28"
+ ],
+ "docs": [
+  "CSR policy",
+  "CSR guidelines",
+  "application form",
+  "proposal format",
+  "CSR project proposal guidelines",
+  "FAQ NGO CSR"
+ ],
+ "domains": [
+  "csr.gov.in",
+  "gov.in",
+  "nic.in",
+  "org.in",
+  "co.in",
+  "foundation"
+ ],
+ "hindi": {
+  "opportunity": [
+   "प्रस्ताव आमंत्रित",
+   "आवेदन आमंत्रित",
+   "रुचि की अभिव्यक्ति",
+   "अनुदान के लिए आवेदन",
+   "एनजीओ से आवेदन",
+   "पैनल में शामिल करने हेतु आवेदन",
+   "अंतिम तिथि",
+   "निविदा सूचना"
+  ],
+  "funder": [
+   "सीएसआर",
+   "कॉर्पोरेट सामाजिक उत्तरदायित्व",
+   "सीएसआर निधि",
+   "सीएसआर फाउंडेशन",
+   "स्वयंसेवी संस्था",
+   "गैर सरकारी संगठन",
+   "एनजीओ"
+  ],
+  "theme": [
+   "स्वास्थ्य शिविर",
+   "नेत्र जांच शिविर",
+   "प्राथमिक चिकित्सा प्रशिक्षण",
+   "अग्नि सुरक्षा प्रशिक्षण",
+   "स्कूल स्वास्थ्य जांच",
+   "दिव्यांग",
+   "महिला सशक्तिकरण",
+   "कौशल विकास",
+   "जागरूकता अभियान",
+   "क्षय रोग",
+   "पोषण",
+   "मोबाइल मेडिकल यूनिट",
+   "स्वास्थ्य",
+   "जागरूकता",
+   "शिविर",
+   "प्रशिक्षण",
+   "जागरूकता कार्यक्रम",
+   "जांच",
+   "एड्स",
+   "विश्व एड्स"
+  ],
+  "geo": [
+   "दिल्ली",
+   "हरियाणा",
+   "उत्तर प्रदेश",
+   "राजस्थान",
+   "पंजाब",
+   "गुरुग्राम",
+   "नोएडा"
+  ]
+ },
+ "fixed_queries": [
+  {
+   "q": "site:gov.in \"grant-in-aid\" \"voluntary organisations\" 2026-27",
+   "template": "FIX-S1",
+   "lang": "en",
+   "group": "schemes"
+  },
+  {
+   "q": "site:gov.in \"proposals are invited\" NGO scheme 2026",
+   "template": "FIX-S2",
+   "lang": "en",
+   "group": "schemes"
+  },
+  {
+   "q": "filetype:pdf \"online applications\" \"NGO\" ministry scheme 2026-27 \"last date\"",
+   "template": "FIX-S3",
+   "lang": "en",
+   "group": "schemes"
+  },
+  {
+   "q": "site:pib.gov.in scheme NGO \"implementing agencies\" 2026",
+   "template": "FIX-S4",
+   "lang": "en",
+   "group": "schemes"
+  },
+  {
+   "q": "site:nic.in \"targeted intervention\" NGO \"expression of interest\" 2026",
+   "template": "FIX-S5",
+   "lang": "en",
+   "group": "schemes"
+  },
+  {
+   "q": "\"स्वैच्छिक संगठनों\" अनुदान योजना आवेदन 2026",
+   "template": "FIX-S6",
+   "lang": "hi",
+   "group": "schemes"
+  },
+  {
+   "q": "\"HDFC Parivartan\" call for proposals NGO 2026",
+   "template": "FIX-L1",
+   "lang": "en",
+   "group": "login-only funder"
+  },
+  {
+   "q": "\"Infosys Foundation\" call for proposals NGO 2026",
+   "template": "FIX-L2",
+   "lang": "en",
+   "group": "login-only funder"
+  },
+  {
+   "q": "\"Mahindra mGrant\" call for proposals NGO 2026",
+   "template": "FIX-L3",
+   "lang": "en",
+   "group": "login-only funder"
+  }
+ ],
+ "templates": [
+  {
+   "id": "T1",
+   "lang": "en",
+   "pattern": "\"{opportunity}\" {funder} {theme} NGO {year}",
+   "slots": [
+    "opportunity",
+    "funder",
+    "theme",
+    "year"
+   ]
+  },
+  {
+   "id": "T2",
+   "lang": "en",
+   "pattern": "{funder} \"{opportunity}\" {geo} NGO",
+   "slots": [
+    "funder",
+    "opportunity",
+    "geo"
+   ]
+  },
+  {
+   "id": "T3",
+   "lang": "en",
+   "pattern": "filetype:pdf {funder} \"{opportunity}\" {theme}",
+   "slots": [
+    "funder",
+    "opportunity",
+    "theme"
+   ]
+  },
+  {
+   "id": "T4",
+   "lang": "en",
+   "pattern": "intitle:\"{opportunity}\" {funder} NGO",
+   "slots": [
+    "opportunity",
+    "funder"
+   ]
+  },
+  {
+   "id": "T5",
+   "lang": "en",
+   "pattern": "site:{domain} \"{opportunity}\" {theme}",
+   "slots": [
+    "domain",
+    "opportunity",
+    "theme"
+   ]
+  },
+  {
+   "id": "T6",
+   "lang": "en",
+   "pattern": "\"{docs}\" {funder} NGO apply {year}",
+   "slots": [
+    "docs",
+    "funder",
+    "year"
+   ]
+  },
+  {
+   "id": "T7",
+   "lang": "en",
+   "pattern": "inurl:csr \"{opportunity}\" NGO {geo}",
+   "slots": [
+    "opportunity",
+    "geo"
+   ]
+  },
+  {
+   "id": "T8",
+   "lang": "hi",
+   "pattern": "{hi_opportunity} {hi_funder} {hi_theme}",
+   "slots": [
+    "hi_opportunity",
+    "hi_funder",
+    "hi_theme"
+   ]
+  },
+  {
+   "id": "T9",
+   "lang": "hi",
+   "pattern": "{hi_funder} {hi_opportunity} {hi_geo}",
+   "slots": [
+    "hi_funder",
+    "hi_opportunity",
+    "hi_geo"
+   ]
+  }
+ ],
+ "skip_domains": [
+  "facebook.com",
+  "instagram.com",
+  "twitter.com",
+  "x.com",
+  "youtube.com",
+  "youtu.be",
+  "linkedin.com",
+  "pinterest.com",
+  "wikipedia.org",
+  "quora.com",
+  "reddit.com",
+  "amazon.in",
+  "amazon.com",
+  "flipkart.com",
+  "naukri.com",
+  "indeed.com",
+  "glassdoor.com",
+  "tenderdetail.com",
+  "bidassist.com",
+  "tender247.com",
+  "tendersontime.com",
+  "tenderwatch.in",
+  "ngobox.org",
+  "bing.com",
+  "google.com",
+  "duckduckgo.com"
+ ],
+ "skip_extensions": [
+  "jpg",
+  "jpeg",
+  "png",
+  "gif",
+  "webp",
+  "svg",
+  "zip",
+  "rar",
+  "mp4",
+  "mp3",
+  "exe",
+  "apk",
+  "css",
+  "js",
+  "xls",
+  "xlsx",
+  "ppt",
+  "pptx"
+ ],
+ "settings": {
+  "queries_per_week": 60,
+  "exploit_share": 0.4,
+  "engines": [
+   "brave_browser",
+   "google_browser",
+   "bing_browser"
+  ],
+  "engine_every": {
+   "brave_browser": 1,
+   "google_browser": 1,
+   "bing_browser": 3
+  },
+  "engine_note": "round 8: Brave first and every query (1 query every 5 minutes (round 10: Brave answered 429 after 5 queries 2-3 min apart, twice on 2 Dec)). Google is gated: at most 3 queries a day, spread out (2 h apart), never before its block expires, and OFF for the week after 2 blocks in a week. Bing every 3rd query, with a plain query (no quotes or operators: Bing reads a quoted 'call for proposals' as phone calls). Real Chromium, certificate checks ON, never a captcha.",
+  "gap_min_seconds": 45,
+  "gap_max_seconds": 120,
+  "resolve_pause_seconds": 1.5,
+  "hindi_share": 0.1,
+  "hindi_dead_weeks": 3,
+  "slice_minutes": 25,
+  "pause_seconds": 4,
+  "results_per_query": 20,
+  "triage_batch": 50,
+  "max_model_calls_per_week": 20,
+  "judge_reserve": 8,
+  "searxng_enabled": false,
+  "searxng_url": "http://127.0.0.1:8888",
+  "gap_seconds": {
+   "brave_browser": [
+    300,
+    330
+   ],
+   "google_browser": [
+    60,
+    120
+   ],
+   "bing_browser": [
+    60,
+    120
+   ]
+  },
+  "google_daily_cap": 3,
+  "google_min_spacing_minutes": 120,
+  "google_blocks_max_per_week": 2,
+  "google_pause_days": 3,
+  "tavily_key_env": "TAVILY_API_KEY",
+  "brave_api_key_env": "BRAVE_API_KEY",
+  "use_mined_vocab": true
+ },
+ "mined": {
+  "date": "2026-12-02",
+  "en": [
+   "training",
+   "empanelment",
+   "health",
+   "awareness",
+   "iec",
+   "skill",
+   "capacity building",
+   "evaluation",
+   "ngos",
+   "research",
+   "assessment",
+   "consultancy",
+   "consultant",
+   "iec activities",
+   "event",
+   "ngo",
+   "skill development training"
+  ],
+  "hi": [
+   "स्वास्थ्य",
+   "जागरूकता",
+   "शिविर",
+   "प्रशिक्षण",
+   "जागरूकता कार्यक्रम",
+   "जांच",
+   "एड्स",
+   "विश्व एड्स"
+  ],
+  "counts": {
+   "training": {
+    "items": 69,
+    "graded": 26
+   },
+   "empanelment": {
+    "items": 68,
+    "graded": 21
+   },
+   "health": {
+    "items": 46,
+    "graded": 20
+   },
+   "awareness": {
+    "items": 31,
+    "graded": 12
+   },
+   "skill development": {
+    "items": 20,
+    "graded": 8
+   },
+   "iec": {
+    "items": 27,
+    "graded": 12
+   },
+   "skill": {
+    "items": 26,
+    "graded": 12
+   },
+   "capacity building": {
+    "items": 16,
+    "graded": 9
+   },
+   "evaluation": {
+    "items": 22,
+    "graded": 3
+   },
+   "ngos": {
+    "items": 21,
+    "graded": 9
+   },
+   "research": {
+    "items": 19,
+    "graded": 7
+   },
+   "assessment": {
+    "items": 16,
+    "graded": 6
+   },
+   "consultancy": {
+    "items": 16,
+    "graded": 6
+   },
+   "consultant": {
+    "items": 16,
+    "graded": 4
+   },
+   "iec activities": {
+    "items": 10,
+    "graded": 4
+   },
+   "event": {
+    "items": 14,
+    "graded": 4
+   },
+   "ngo": {
+    "items": 14,
+    "graded": 8
+   },
+   "skill development training": {
+    "items": 8,
+    "graded": 4
+   },
+   "स्वास्थ्य": {
+    "items": 76,
+    "seed_items": 76
+   },
+   "जागरूकता": {
+    "items": 64,
+    "seed_items": 64
+   },
+   "शिविर": {
+    "items": 64,
+    "seed_items": 64
+   },
+   "प्रशिक्षण": {
+    "items": 62,
+    "seed_items": 62
+   },
+   "जागरूकता कार्यक्रम": {
+    "items": 41,
+    "seed_items": 41
+   },
+   "जांच": {
+    "items": 48,
+    "seed_items": 43
+   },
+   "एड्स": {
+    "items": 47,
+    "seed_items": 43
+   },
+   "विश्व एड्स": {
+    "items": 30,
+    "seed_items": 30
+   },
+   "स्वास्थ्य शिविर": {
+    "items": 25,
+    "seed_items": 25
+   }
+  }
+ }
+}

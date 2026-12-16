@@ -1,0 +1,30 @@
+# CHES private data and secrets: never commit
+private/
+*.env
+.env*
+.radar.env
+ches_facts.json
+**/ches_facts.json
+!**/ches_facts.example.json
+*.pem
+*.key
+credentials*.json
+token*.json
+# runtime state
+radar/data/
+radar/.venv/
+radar/node_modules/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+# large or third-party material
+*.pdf
+*.zip
+*.csv
+*.xlsx
+
+# test fixtures are public documents the tests need
+!radar/tests/fixtures/**

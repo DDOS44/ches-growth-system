@@ -1,0 +1,204 @@
+{
+ "captcha": [
+  {
+   "name": "eProcurement System Chandigarh UT Administration",
+   "url": "https://etenders.chd.nic.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://etenders.chd.nic.in/nicgep/app"
+  },
+  {
+   "name": "Haryana eProcurement System",
+   "url": "https://etenders.hry.nic.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://etenders.hry.nic.in/nicgep/app"
+  },
+  {
+   "name": "Rajasthan eProcurement System (GePNIC)",
+   "url": "https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://eproc.rajasthan.gov.in/nicgep/app"
+  },
+  {
+   "name": "Punjab eProcurement System",
+   "url": "https://eproc.punjab.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://eproc.punjab.gov.in/nicgep/app"
+  },
+  {
+   "name": "Himachal Pradesh eProcurement System",
+   "url": "https://hptenders.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://hptenders.gov.in/nicgep/app"
+  },
+  {
+   "name": "Uttarakhand eProcurement System (GePNIC)",
+   "url": "https://uktenders.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://uktenders.gov.in/nicgep/app"
+  },
+  {
+   "name": "Madhya Pradesh eProcurement System",
+   "url": "https://mptenders.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://mptenders.gov.in/nicgep/app"
+  },
+  {
+   "name": "UT Administration of Ladakh e-Procurement Portal",
+   "url": "https://tenders.ladakh.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://tenders.ladakh.gov.in/nicgep/app"
+  },
+  {
+   "name": "Government of Jammu and Kashmir e-Procurement System",
+   "url": "https://jktenders.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://jktenders.gov.in/nicgep/app"
+  },
+  {
+   "name": "West Bengal e-Procurement System (New Portal)",
+   "url": "https://tenders.wb.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://tenders.wb.gov.in/nicgep/app"
+  },
+  {
+   "name": "West Bengal e-Procurement System (Legacy Portal)",
+   "url": "https://wbtenders.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://wbtenders.gov.in/nicgep/app"
+  },
+  {
+   "name": "Delhi Government e-Procurement System (did not load for me)",
+   "url": "https://govtprocurement.delhi.gov.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://govtprocurement.delhi.gov.in/nicgep/app"
+  },
+  {
+   "name": "Government of Uttar Pradesh e-Procurement System (did not load for me)",
+   "url": "https://etender.up.nic.in/nicgep/app?page=FrontEndAdvancedSearch&service=page",
+   "home": "https://etender.up.nic.in/nicgep/app"
+  }
+ ],
+ "not_loaded": [
+  {
+   "name": "Central Public Procurement Portal - Active Tenders",
+   "url": "https://eprocure.gov.in/cppp/#/activeTenders",
+   "why": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://eprocure.gov.in/cppp/#/activeTender"
+  },
+  {
+   "name": "Delhi Government e-Procurement System",
+   "url": "https://govtprocurement.delhi.gov.in/nicgep/app",
+   "why": "Error: Page.goto: net::ERR_TIMED_OUT at https://govtprocurement.delhi.gov.in/nicgep/app\nCa"
+  },
+  {
+   "name": "Government of Uttar Pradesh e-Procurement System",
+   "url": "https://etender.up.nic.in/nicgep/app",
+   "why": "TimeoutError: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://et"
+  }
+ ],
+ "other": [
+  {
+   "name": "Ministry of Health and Family Welfare - Tenders",
+   "url": "https://mohfw.gov.in/tenders",
+   "why": "not fetched in code: HTTP 200, 1050 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "Ministry of Education - Tenders",
+   "url": "https://www.education.gov.in/tenders",
+   "why": "not fetched in code: HTTP 200, 961 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "ReliefWeb India",
+   "url": "https://reliefweb.int/country/ind",
+   "why": "The portal primarily publishes disaster situation reports, maps, and individual recruitment rather than institutional tenders or grants. However, because five deep pages failed to fetch with HTTP 202,",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "Asian Development Bank (ADB)",
+   "url": "https://www.adb.org/projects/tenders",
+   "why": "not fetched in code: HTTP 403, 449 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "Delhi Cantonment Board",
+   "url": "https://delhi.cantt.gov.in/doc_category/tenders/",
+   "why": "Delhi Cantonment Board operates in CHES primary Delhi territory, but the saved listing is an empty shell with zero notices rendered. Because coverage confidence is poor due to possible unrendered dyna",
+   "verdict": "NEEDS_BROWSER"
+  },
+  {
+   "name": "Pt. B.D. Sharma UHS Rohtak / PGIMS - Tenders",
+   "url": "https://www.uhsr.ac.in/tenders",
+   "why": "not fetched in code: HTTP 503, 27 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "Ghaziabad Nagar Nigam Citizen Portal",
+   "url": "https://onlinegnn.com/",
+   "why": "not fetched in code: HTTP 200, 904 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "State Public Procurement Portal (SPPP) Rajasthan",
+   "url": "https://sppp.rajasthan.gov.in/bidsearch.php",
+   "why": "Rajasthan is a core target state for CHES, but the listing pages are interactive search forms requiring CAPTCHA and dynamic rendering. The static crawl captured zero notices. A headless browser sessio",
+   "verdict": "NEEDS_BROWSER"
+  },
+  {
+   "name": "National Health Mission Rajasthan",
+   "url": "https://nhm.rajasthan.gov.in/pages/sm/tender-list/19265/236/0",
+   "why": "The case for monitoring is stronger because NHM Rajasthan is a primary health authority in CHES's core geography. Although the current text displays no records, state health missions frequently releas",
+   "verdict": "NEEDS_BROWSER"
+  },
+  {
+   "name": "Municipal Corporation Amritsar",
+   "url": "http://webadmin.mcamritsar.org/home/filelist",
+   "why": "The against case shows only civil works and probe files so far, but coverage is poor with only 10 recent notices read. Amritsar is in Punjab, a core CHES operating territory where municipal health and",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "Nagar Nigam Haldwani-Kathgodam",
+   "url": "https://haldwaninagarnigam.com/Tender",
+   "why": "The portal is an active, dated listing from a key municipal corporation in Uttarakhand (CHES operational area). While notice titles are generic and lack scope descriptions on the listing page, municip",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "Uttarakhand Pollution Control Board (UKPCB / UEPPCB)",
+   "url": "https://ukpcb.uk.gov.in/home/url?id=49&menu_type=main",
+   "why": "The case against is stronger because UKPCB procurement consists of commercial services, goods, and technical studies restricted to academic institutions. However, because three sibling pages failed to",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "Kolkata Municipal Corporation (Tender Barta)",
+   "url": "https://kmc.wb.gov.in/tender-details/tenderbarta",
+   "why": "not fetched in code: HTTP 200, 413 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "Department of Women & Child Development and Social Welfare",
+   "url": "https://wcdsw.wb.gov.in",
+   "why": "not fetched in code: HTTP 200, 52 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "Paschim Banga Samagra Shiksha Mission (Banglar Shiksha)",
+   "url": "https://banglarshiksha.wb.gov.in/Frontend/publication",
+   "why": "The case against is stronger as visible items are obsolete 2011-2017 circulars with zero NGO tenders. However, the tender filter was not applied during scraping and pagination was cut off. A human mus",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "West Bengal State AIDS Prevention & Control Society",
+   "url": "https://wbsapcs.wbhealth.gov.in/tenders/",
+   "why": "not fetched in code: HTTP err:CertificateVerifyError, 0 chars. the operator checks by hand.",
+   "verdict": "NOT_FETCHED"
+  },
+  {
+   "name": "West Bengal Pollution Control Board",
+   "url": "https://www.wbpcb.gov.in/tenders",
+   "why": "The case against is stronger due to heavy concentration of commercial goods, lab supplies, and manpower. However, with 145 notices lacking visible dates, listing text truncated, and two sibling/archiv",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "Howrah Municipal Corporation",
+   "url": "https://www.myhmc.in/tender",
+   "why": "The portal actively publishes fresh Health and NULM notices where NGOs commonly bid, but scope remains ambiguous due to placeholder titles, and West Bengal is a stretch location. Because watching cost",
+   "verdict": "CHECK_BY_HAND"
+  },
+  {
+   "name": "National CSR Exchange (MCA)",
+   "url": "https://csrxchange.gov.in/",
+   "why": "login + captcha: the operator logs in (CHES qualifies via CSR-1). Never automated.",
+   "verdict": "HAND_WEEKLY",
+   "cadence": "weekly"
+  }
+ ],
+ "count": 35
+}

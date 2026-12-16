@@ -1,0 +1,617 @@
+{
+ "_about": "SYNTHETIC test facts for the radar's unit tests. Every identifier and figure here is fake. Real facts live in the private data pack.",
+ "facts": {
+  "name": {
+   "value": "Chhavi Health & Educational Society",
+   "short": "CHES",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "entity_type": {
+   "value": "registered society (non-profit NGO) under the Societies Registration Act, 1860, Delhi",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "registration_no": {
+   "value": "S/00000 of 1990",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "registered_year": {
+   "value": 1987,
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "pan": {
+   "value": "ABCDE1234F",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "reg_12a": {
+   "value": "held (provisional)",
+   "urn": "AAATX0000XE00000",
+   "order_date": "2025-09-18",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "reg_80g": {
+   "value": "held",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "csr1": {
+   "value": "CSR00000000",
+   "letter_date": "2025-11-22",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "darpan_id": {
+   "value": "DL/2026/0000000",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "gst": {
+   "value": "not_held",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test",
+   "tag_text": "GST: CHES is a registered non-profit with 12A; charitable services are generally GST-exempt; confirm with the issuer.",
+   "note": "Never say 12A equals GST (operator, 20 Nov)."
+  },
+  "fcra": {
+   "value": "not_held",
+   "policy": "tag, never exclude",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "gem_seller": {
+   "value": "not_held",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "msme": {
+   "value": "not_held",
+   "note": "CHES is a society, not an MSME: an MSME-only EMD exemption does not apply",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "turnover_fy2023_24": {
+   "value": 5400000,
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "turnover_fy2024_25": {
+   "value": 910000,
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test",
+   "note": "synthetic note for the test"
+  },
+  "turnover_fy2025_26": {
+   "value": 6300000,
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "audited_years": {
+   "value": [
+    "FY2023-24",
+    "FY2024-25",
+    "FY2025-26"
+   ],
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "geography": {
+   "value": "Works directly in Delhi-NCR and with partners in Haryana, Uttar Pradesh, Rajasthan and Punjab",
+   "note": "This is the CLIENT-COPY wording (memory feedback_ches_geography_wording: 'we have partners'). Radar tiers are the separate fact geography_tiers.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "scope_moa": {
+   "value": [
+    "education: schools and vocational institutes, education for poor and backward children, libraries, publications, seminars, adult education, vocational training (incl. for persons with disabilities)",
+    "health: hospitals, dispensaries, diagnostics, maternity and child health, family planning, AYUSH, communicable disease and cancer, creches, eye camps, immunisation, blood donation, nutrition",
+    "awareness, rights and social inclusion: stigma (HIV), anti-discrimination, ableism, ageism, gender and women's rights, disability, de-addiction",
+    "and similar or related work"
+   ],
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test",
+   "note": "Line 'and similar or related work' added by the operator, 20 Nov (round 2)."
+  },
+  "record": {
+   "value": [
+    {
+     "text": "school health check-ups with Delhi government schools (10 schools allotted, Nov 2002; ~84 principal letters 2003-05, e.g. 2,394 students Narela 26 Feb 2005)",
+     "matrix_row": "School health check-ups, Delhi government schools",
+     "strength": "scan checked (clipping + 3 letters); rest Flash reading",
+     "keywords": [
+      "school health",
+      "health check",
+      "check-up",
+      "checkup",
+      "screening",
+      "students"
+     ]
+    },
+    {
+     "text": "slum health services and immunisation (63,358 patients in Delhi slums 1996-97; 2,248 children vaccinated in measles drives; Special Immunisation Drive 1998)",
+     "matrix_row": "Slum health services and immunisation; Special Immunisation Drive, Delhi",
+     "strength": "scan checked",
+     "keywords": [
+      "slum",
+      "immunisation",
+      "immunization",
+      "vaccination",
+      "community health",
+      "health camp",
+      "measles",
+      "pulse polio"
+     ]
+    },
+    {
+     "text": "mobile health van and dispensary (NCC camp 1998)",
+     "matrix_row": "Mobile health van and dispensary",
+     "strength": "Flash reading",
+     "keywords": [
+      "mobile health",
+      "mobile medical",
+      "van",
+      "dispensary",
+      "mmu"
+     ]
+    },
+    {
+     "text": "women's health (Stree Shakti) camps with Delhi Social Welfare and the Delhi Commission for Women, with counselling",
+     "matrix_row": "Women's health, Stree Shakti camps",
+     "strength": "photo only",
+     "keywords": [
+      "women",
+      "stree shakti",
+      "counselling",
+      "women's health",
+      "mahila"
+     ]
+    },
+    {
+     "text": "awareness campaigns: street plays and rallies on de-addiction, education and health; HIV/AIDS awareness (MITWA project)",
+     "matrix_row": "Awareness campaigns",
+     "strength": "photo only; About page is text",
+     "keywords": [
+      "awareness",
+      "street play",
+      "nukkad",
+      "rally",
+      "iec",
+      "de-addiction",
+      "drug",
+      "hiv",
+      "aids",
+      "tobacco",
+      "anti-smoking",
+      "behaviour change",
+      "sensitization"
+     ]
+    },
+    {
+     "text": "nutrition and eye-care (Vitamin A, healthy eyes) exhibition in a school",
+     "matrix_row": "Nutrition and eye-care exhibition in a school",
+     "strength": "photo only",
+     "keywords": [
+      "nutrition",
+      "eye",
+      "vision",
+      "vitamin"
+     ]
+    }
+   ],
+   "dropped_on_resource": [
+    "RCH, first aid and fire safety training (not in the proof matrix)",
+    "women and child health, senior citizen care, yoga and wellness (not in the proof matrix)",
+    "skill development for youth and women (not in the proof matrix; covered instead by the audited spend heads in recent_activities)"
+   ],
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "does_not_do": {
+   "value": [
+    "supplying goods",
+    "civil works or construction",
+    "software or IT",
+    "manpower supply"
+   ],
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "recent_projects": {
+   "value": [],
+   "note": "Proof bank (item 23) not built yet: no project since Dec 2023 with dates, place and numbers on file. Award eligibility stays 'unknown_needs_proof' until this is filled with Raghav Bhaiya. Round 2: award eligibility may cite recent_activities as PARTIAL proof (spend heads, no places or numbers).",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "turnover_three_year_average": {
+   "value": 4203333,
+   "derived_from": [
+    "turnover_fy2023_24",
+    "turnover_fy2024_25",
+    "turnover_fy2025_26"
+   ],
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "empanelments": {
+   "value": [],
+   "note": "Bodies CHES is already empanelled with as a training/implementing partner. None on file. Add a body here (with its letter) and 'only empanelled with <body>' calls stop failing for it.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "facilities_run": {
+   "value": [],
+   "note": "CHES runs no hospital, diagnostic centre, blood bank, nursing home or lab (it runs camps and outreach). Calls that empanel those facilities are NOT ELIGIBLE AS WRITTEN.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "geography_tiers": {
+   "value": {
+    "home": [
+     "delhi",
+     "haryana",
+     "uttar pradesh",
+     "rajasthan",
+     "punjab",
+     "chandigarh",
+     "uttarakhand",
+     "himachal pradesh"
+    ],
+    "hindi_belt": [
+     "madhya pradesh",
+     "bihar",
+     "jharkhand",
+     "chhattisgarh",
+     "jammu and kashmir"
+    ],
+    "outside": [
+     "andhra pradesh",
+     "telangana",
+     "karnataka",
+     "tamil nadu",
+     "kerala",
+     "puducherry",
+     "west bengal",
+     "odisha",
+     "assam",
+     "arunachal pradesh",
+     "manipur",
+     "meghalaya",
+     "mizoram",
+     "nagaland",
+     "sikkim",
+     "tripura",
+     "gujarat",
+     "maharashtra",
+     "goa",
+     "andaman and nicobar",
+     "lakshadweep",
+     "dadra and nagar haveli and daman and diu",
+     "ladakh"
+    ]
+   },
+   "rule": "CHES works in states near Delhi where Hindi or English communication works (the operator). Radar tier: home = 1, hindi_belt = 2 (farther), outside = 3. Drives the radar's tier logic only; client copy uses the 'geography' wording fact.",
+   "not_verified": "goa, andaman and nicobar, lakshadweep, dadra/daman (outside) were placed by Claude under the operator's rule; not in the list.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test",
+   "ladakh": "Operator, 21 Nov: Ladakh is outside (not tier 2)."
+  },
+  "recent_activities": {
+   "value": [
+    {
+     "head": "health check-up camps",
+     "fy2023_24": 520000,
+     "fy2024_25": null,
+     "fy2025_26": 540000,
+     "keywords": [
+      "health camp",
+      "health check",
+      "check-up",
+      "checkup",
+      "medical camp",
+      "screening",
+      "health camps"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "blood test camps",
+     "fy2023_24": 630000,
+     "fy2024_25": null,
+     "fy2025_26": 690000,
+     "keywords": [
+      "blood test",
+      "diagnostic camp",
+      "screening",
+      "anaemia",
+      "anemia",
+      "haemoglobin"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "blood donation camps",
+     "fy2023_24": 200000,
+     "fy2024_25": null,
+     "fy2025_26": 780000,
+     "keywords": [
+      "blood donation",
+      "blood bank",
+      "donation camp"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "doctor training camps",
+     "fy2023_24": 380000,
+     "fy2024_25": null,
+     "fy2025_26": 230000,
+     "keywords": [
+      "doctor training",
+      "training of doctors",
+      "medical training",
+      "capacity building",
+      "cme"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "women empowerment training",
+     "fy2023_24": 590000,
+     "fy2024_25": null,
+     "fy2025_26": 740000,
+     "keywords": [
+      "women empowerment",
+      "women",
+      "mahila",
+      "gender",
+      "self help group",
+      "shg"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "skill development",
+     "fy2023_24": 320000,
+     "fy2024_25": 13000,
+     "fy2025_26": 440000,
+     "keywords": [
+      "skill development",
+      "skilling",
+      "vocational",
+      "livelihood",
+      "training programme"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "distribution of study materials",
+     "fy2023_24": 350000,
+     "fy2024_25": 11000,
+     "fy2025_26": 690000,
+     "keywords": [
+      "study material",
+      "books",
+      "stationery",
+      "education",
+      "school kits",
+      "learning material"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "nursery and plantation",
+     "fy2023_24": 310000,
+     "fy2024_25": 11000,
+     "fy2025_26": 310000,
+     "keywords": [
+      "plantation",
+      "tree",
+      "nursery",
+      "environment",
+      "green",
+      "afforestation"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "cleanliness drive",
+     "fy2023_24": 970000,
+     "fy2024_25": 29000,
+     "fy2025_26": 150000,
+     "keywords": [
+      "cleanliness",
+      "swachh",
+      "swachhta",
+      "swach bharat",
+      "sanitation",
+      "hygiene",
+      "waste"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "health care awareness programme",
+     "fy2023_24": null,
+     "fy2024_25": 130000,
+     "fy2025_26": null,
+     "keywords": [
+      "health awareness",
+      "awareness",
+      "iec"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "awareness programme",
+     "fy2023_24": null,
+     "fy2024_25": 120000,
+     "fy2025_26": null,
+     "keywords": [
+      "awareness",
+      "iec",
+      "sensitization"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "food and ration distribution",
+     "fy2023_24": null,
+     "fy2024_25": 180000,
+     "fy2025_26": null,
+     "keywords": [
+      "food distribution",
+      "ration",
+      "nutrition"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "computer classes",
+     "fy2023_24": null,
+     "fy2024_25": 35000,
+     "fy2025_26": null,
+     "keywords": [
+      "computer",
+      "digital literacy"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "education and literacy",
+     "fy2023_24": null,
+     "fy2024_25": 35000,
+     "fy2025_26": null,
+     "keywords": [
+      "education",
+      "literacy",
+      "adult education"
+     ],
+     "source": "synthetic test value"
+    },
+    {
+     "head": "environment and education seminar",
+     "fy2023_24": null,
+     "fy2024_25": 27000,
+     "fy2025_26": null,
+     "keywords": [
+      "environment",
+      "seminar"
+     ],
+     "source": "synthetic test value"
+    }
+   ],
+   "note": "audited spend heads; no places, headcounts or photos yet. Rupees spent per head per year (None = no such head that year). Used to widen scope matching (theme rubric, state-experience rule) and as PARTIAL award proof; never as a project with numbers.",
+   "fy2024_25_reading": "a synthetic scan (test value) by OCR + image: the amount column is printed one line lower than the labels; read as amount n = label n (23 labels, 23 amounts; amounts + closing balance 26,250 = 9,27,662 total exactly). FY24-25 heads: plantation 11,230; skill development 12,540; books & stationery 11,260; Swach Bharat Abhiyan 29,360 (= cleanliness); food 1,09,360 + rasan 70,932.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "ca_certificate_on_request": {
+   "value": "a CA-certified statement or turnover certificate can be arranged on request",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "work_states_documented": {
+   "value": [
+    "delhi"
+   ],
+   "note": "States where CHES's OWN work is documented. Partner states in the 'geography' wording (Haryana, UP, Rajasthan, Punjab) have no document yet ('We have no document showing work in Rajasthan'); the Uttarakhand camps of 1994 were by Dr. Sanjeev and Dr. Poonam personally. Used only by the state-experience rule: '5+ years in <state>' where <state> is not here AND CHES never did that scope anywhere = obvious no. Operator, 21 Nov: partner states do NOT count (nothing on file proves CHES's own work there).",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "epf": {
+   "value": "not_held",
+   "note": "EPF registration: not in the credentials folder (no certificate on file). NOT VERIFIED with Raghav Bhaiya; change here if CHES holds it.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "esic": {
+   "value": "not_held",
+   "note": "ESIC registration: not in the credentials folder (no certificate on file). NOT VERIFIED with Raghav Bhaiya; change here if CHES holds it.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  },
+  "office_locations": {
+   "value": [
+    "delhi"
+   ],
+   "note": "Registered office 434 Dr. Mukherjee Nagar, Delhi (MoA). A 'functional office / coordinator within <place>' clause is unmet unless the place is here.",
+   "source_doc": "synthetic test value",
+   "source_page_or_line": "synthetic test value",
+   "verified_on": "2026-01-01",
+   "verified_by": "test"
+  }
+ },
+ "retired_text": [
+  "two-year average",
+  "58.5 lakh",
+  "FY2024-25 not held",
+  "not held (no CA-certified statement)"
+ ],
+ "_retired_text_about": "Strings that must never appear in an outgoing message (retired facts). send_held refuses a message containing any of them."
+}

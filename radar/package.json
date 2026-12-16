@@ -1,0 +1,6 @@
+{
+  "name": "ches-tender-radar-pdf",
+  "private": true,
+  "description": "Only used by tools/html2pdf.mjs (the one-page PDF card).",
+  "dependencies": { "playwright": "^1.50.0" }
+}

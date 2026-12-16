@@ -1,0 +1,9 @@
+{
+ "version": 1,
+ "note": "Round 10 item 4. Issuers whose own public pages may list a tender the aggregator hides behind a login. Plain fetch, certificate checks ON, never a login or captcha. A page that fails is named on the card, never retried insecurely. Add an issuer here only after checking its page loads.",
+ "sites": [
+  {"name": "REC Foundation / RECPDCL", "match": "rec foundation|recpdcl|rural electrification corporation|rec limited",
+   "pages": ["https://www.recpdcl.in/tenders", "https://www.recpdcl.in/csr", "https://www.recpdcl.in/csrproposal"],
+   "checked": "2026-12-03: recpdcl.in loads (200). recfoundation.in has a certificate fault from this Mac (hostname mismatch) and recindia.nic.in timed out: both left alone."}
+ ]
+}

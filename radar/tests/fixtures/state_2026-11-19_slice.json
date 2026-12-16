@@ -1,0 +1,773 @@
+{
+ "version": 1,
+ "leads": {
+  "tenderforregardingtheoperationofprivatenonsubsidiz|": {
+   "kind": "aggregator",
+   "source": "TenderDetail",
+   "id": "46143745",
+   "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/46143745/d819b648490b98bf2ac464f45712119d",
+   "urls": [
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/46143745/d819b648490b98bf2ac464f45712119d"
+   ],
+   "title": "Tender For Regarding The Operation Of Private/Non-Subsidized De-Addiction Centers",
+   "description": "Tender For Regarding The Operation Of Private/Non-Subsidized De-Addiction Centers",
+   "authority": "",
+   "tender_no": "",
+   "location": "Lucknow → Uttar Pradesh",
+   "state_hint": "",
+   "closing": "",
+   "card_closing": "",
+   "closing_mismatch": false,
+   "value_text": "Ref. Documents",
+   "value_rs": null,
+   "emd": "Ref. Documents",
+   "doc_fee": "Ref. Documents",
+   "mode": "Offline",
+   "issuer_type": "Public Administrative Department Government Departments",
+   "detail_fetched": true,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "yes",
+   "g_fit": 2,
+   "g_fcra": "no",
+   "g_reason": "De-addiction center operations fit CHES past experience in addiction awareness and health.",
+   "first_seen": "2026-11-10",
+   "tier": 1,
+   "pending_since": "2026-11-10",
+   "prio": "B",
+   "critic": {
+    "id": "46143745",
+    "what_it_is": "Regulating or managing the operation of private and non-subsidized de-addiction centres in Lucknow, Uttar Pradesh.",
+    "work_kind": "services_people_facing",
+    "strongest_objection": "CHES has de-addiction awareness experience, not clinical facility management or licensing for private centres.",
+    "ngo_eligibility": "not_stated",
+    "ches_can_apply": "maybe",
+    "confidence": "medium",
+    "verdict_reason": "CHES has partner reach in UP and de-addiction experience, but centre operation may demand clinical infrastructure."
+   },
+   "risks": [
+    "CHES has de-addiction awareness experience, not clinical facility management or licensing for private centres."
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "fit": "CHES has partner reach in UP and de-addiction experience, but centre operation may demand clinical infrastructure.",
+   "what": "Regulating or managing the operation of private and non-subsidized de-addiction centres in Lucknow, Uttar Pradesh.",
+   "ngo": "not_stated",
+   "first_alert": "2026-11-10"
+  },
+  "categoryhiringofyogaandmeditationservicesasperatcl|2026-11-13": {
+   "kind": "aggregator",
+   "source": "BidAssist",
+   "id": "cefb1f40-166d-495e-88cb-c823ed49240d",
+   "url": "https://bidassist.com/rajasthan-tenders/indian-army/detail-cefb1f40-166d-495e-88cb-c823ed49240d",
+   "urls": [
+    "https://bidassist.com/rajasthan-tenders/indian-army/detail-cefb1f40-166d-495e-88cb-c823ed49240d",
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58474243/08edd445702f9e96a5981387c5f5c4b9"
+   ],
+   "title": "Indian Army - Rajasthan Tender | Description: Category: Hiring Of Yoga And Meditation Services - As Per Atc; Leading yoga Institution",
+   "description": "Category: Hiring Of Yoga And Meditation Services - As Per Atc; Leading",
+   "authority": "Indian Army",
+   "tender_no": "***",
+   "location": "Tender ... More The Indian Army has issued a formal invitation for competitive bids for Category: Hiring Of Yoga And Meditation Services - As Per Atc; Leading y",
+   "state_hint": "Bharatpur, Rajasthan",
+   "closing": "2026-11-13",
+   "card_closing": "2026-11-13",
+   "closing_mismatch": false,
+   "value_text": "₹ 48,000",
+   "value_rs": 48000.0,
+   "emd": "Refer Documents",
+   "doc_fee": "Refer Documents",
+   "mode": "",
+   "issuer_type": "Tender ... More The Indian Army has issued a formal invitation for competitive bids for Category: Hiring Of Yoga And Meditation Services - As Per Atc; Leading y",
+   "detail_fetched": true,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "yes",
+   "g_fit": 3,
+   "g_fcra": "no",
+   "g_reason": "Hiring yoga and meditation services directly matches CHES yoga and wellness expertise.",
+   "first_seen": "2026-11-11",
+   "tier": 1,
+   "pending_since": "2026-11-11",
+   "prio": "B",
+   "critic": {
+    "id": "cefb1f40-166d-495e-88cb-c823ed49240d",
+    "what_it_is": "Hiring of yoga and meditation services for the Indian Army under unspecified location and terms.",
+    "work_kind": "services_people_facing",
+    "strongest_objection": "Lacks GeM seller account and GST registration, and tender lacks clear eligibility or location details.",
+    "ngo_eligibility": "not_stated",
+    "ches_can_apply": "maybe",
+    "confidence": "medium",
+    "verdict_reason": "Yoga matches CHES experience, but lack of GST, GeM registration, and missing tender specifics make bidding uncertain."
+   },
+   "risks": [
+    "Lacks GeM seller account and GST registration, and tender lacks clear eligibility or location details."
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": true,
+   "fit": "Yoga matches CHES experience, but lack of GST, GeM registration, and missing tender specifics make bidding uncertain.",
+   "what": "Hiring of yoga and meditation services for the Indian Army under unspecified location and terms.",
+   "ngo": "not_stated",
+   "first_alert": "2026-11-11",
+   "last_checked": "2026-11-13"
+  },
+  "shortdatedtenderdistributionofclothbagsclothbagsup|2026-11-13": {
+   "kind": "aggregator",
+   "source": "TenderDetail",
+   "id": "58484140",
+   "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58484140/ebf9b5bd02b77d68779f0df379f00e79",
+   "urls": [
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58484140/ebf9b5bd02b77d68779f0df379f00e79"
+   ],
+   "title": "Short Dated Tender - Distribution Of Cloth Bags, Cloth Bag Supply Work And Organizing Public Awareness And Counseling Programs On Cleanliness Through Personal Interaction.",
+   "description": "Short Dated Tender - Distribution Of Cloth Bags, Cloth Bag Supply Work And Organizing Public Awareness And Counseling Programs On Cleanliness Through Personal Interaction.",
+   "authority": "Directorate Of Local Bodies",
+   "tender_no": "DLB2627GSOB24240",
+   "location": "Ajmer → Rajasthan",
+   "state_hint": "Rajasthan",
+   "closing": "2026-11-13",
+   "card_closing": "2026-11-13",
+   "closing_mismatch": false,
+   "value_text": "5.10 Lakhs",
+   "value_rs": 509999.99999999994,
+   "emd": "Ref. Documents",
+   "doc_fee": "Ref. Documents",
+   "mode": "Online",
+   "issuer_type": "Public Administrative Department Local Bodies",
+   "detail_fetched": true,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "yes",
+   "g_fit": 2,
+   "g_fcra": "no",
+   "g_reason": "Public awareness and counseling programs on cleanliness match CHES IEC delivery.",
+   "first_seen": "2026-11-12",
+   "tier": 1,
+   "pending_since": "2026-11-12",
+   "prio": "B",
+   "critic": {
+    "id": "58484140",
+    "what_it_is": "Distribution and supply of cloth bags along with organizing public awareness and counseling programs on cleanliness in Ajmer, Rajasthan.",
+    "work_kind": "services_people_facing",
+    "ngo_eligibility": "not_stated",
+    "requirements": [],
+    "needs_we_lack": [],
+    "strongest_objection": "Includes physical procurement and supply of cloth bags alongside awareness programs in Ajmer.",
+    "ches_can_apply": "maybe",
+    "confidence": "medium",
+    "verdict_reason": "Public awareness and counseling fit CHES capabilities, but the scope includes cloth bag supply work."
+   },
+   "risks": [
+    "Includes physical procurement and supply of cloth bags alongside awareness programs in Ajmer."
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": true,
+   "needs": [],
+   "requirements": [],
+   "fit": "Public awareness and counseling fit CHES capabilities, but the scope includes cloth bag supply work.",
+   "what": "Distribution and supply of cloth bags along with organizing public awareness and counseling programs on cleanliness in Ajmer, Rajasthan.",
+   "ngo": "not_stated",
+   "first_alert": "2026-11-12",
+   "last_checked": "2026-11-13"
+  },
+  "shortdatedtenderbidsareinvitedforsurveyormarketres|2026-11-12": {
+   "kind": "aggregator",
+   "source": "TenderDetail",
+   "id": "58470446",
+   "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58470446/1a3ee339f64cc552f4d58a8f236322ec",
+   "urls": [
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58470446/1a3ee339f64cc552f4d58a8f236322ec"
+   ],
+   "title": "Short Dated Tender - Bids Are Invited For Survey Or Market Research Services/ Program Evaluation Or Assessment Survey Services/Feedback Survey - Social Inclusion, Law& Order, Justice Delivery; Quantitative Qualitative",
+   "description": "Short Dated Tender - Bids Are Invited For Survey Or Market Research Services/ Program Evaluation Or Assessment Survey Services/Feedback Survey - Social Inclusion, Law& Order, Justice Delivery; Quantitative Qualitative",
+   "authority": "Social Welfare Department",
+   "tender_no": "GEM/2026/B/8110472",
+   "location": "Kathua → Jammu and Kashmir",
+   "state_hint": "Exemptions Available GeM Jammu and Kashmir",
+   "closing": "2026-11-12",
+   "card_closing": "2026-11-12",
+   "closing_mismatch": false,
+   "value_text": "Ref. Documents",
+   "value_rs": null,
+   "emd": "Ref. Documents",
+   "doc_fee": "Ref. Documents",
+   "mode": "Gem",
+   "issuer_type": "Health and Family Welfare Government Departments",
+   "detail_fetched": true,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "yes",
+   "g_fit": 2,
+   "g_fcra": "no",
+   "g_reason": "Program evaluation and social inclusion survey services; social research scope.",
+   "first_seen": "2026-11-12",
+   "tier": 2,
+   "pending_since": "2026-11-12",
+   "prio": "C",
+   "critic": {
+    "id": "58470446",
+    "what_it_is": "Conducting quantitative and qualitative surveys and program evaluation on social inclusion, law and order, and justice delivery in Kathua, Jammu and Kashmir.",
+    "work_kind": "services_study",
+    "ngo_eligibility": "not_stated",
+    "requirements": [],
+    "needs_we_lack": [],
+    "strongest_objection": "Short-dated GeM bidding requiring field survey deployment in Kathua, Jammu and Kashmir.",
+    "ches_can_apply": "yes",
+    "confidence": "medium",
+    "verdict_reason": "Social inclusion program evaluation and survey work fit study services, which CHES can pursue."
+   },
+   "risks": [
+    "Short-dated GeM bidding requiring field survey deployment in Kathua, Jammu and Kashmir.",
+    "GeM bid: needs a GeM seller account (CHES has none)"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": true,
+   "needs": [],
+   "requirements": [],
+   "fit": "Social inclusion program evaluation and survey work fit study services, which CHES can pursue.",
+   "what": "Conducting quantitative and qualitative surveys and program evaluation on social inclusion, law and order, and justice delivery in Kathua, Jammu and Kashmir.",
+   "ngo": "not_stated",
+   "first_alert": "2026-11-12"
+  },
+  "publicationofexpressionofinteresteoitenderforcomme|2026-11-16": {
+   "kind": "aggregator",
+   "source": "BidAssist",
+   "id": "3fd458d5-8877-4ff2-88c1-23bad3860af0",
+   "url": "https://bidassist.com/chhattisgarh-tenders/government-of-chhattisgarh/detail-3fd458d5-8877-4ff2-88c1-23bad3860af0",
+   "urls": [
+    "https://bidassist.com/chhattisgarh-tenders/government-of-chhattisgarh/detail-3fd458d5-8877-4ff2-88c1-23bad3860af0"
+   ],
+   "title": "Government Of Chhattisgarh - CG Tender | Description: Publication Of Expression Of Interest (eoi) Tender For Commercial Purposes: Developing The Ripa Center, Operating Skill And Manufacturing-related Livelihood Activities, Providing Employment, And Ensuring Maintenance, Security, And Basic Amenities – G",
+   "description": "Publication Of Expression Of Interest (eoi) Tender For Commercial Purposes: Developing The Ripa Center, Operating Skill And Manufacturing-related Livelihood Activities, Providing Employment, And Ensuring Maintenance, Security, And Basic Amenities – G",
+   "authority": "Government Of Chhattisgarh",
+   "tender_no": "***",
+   "location": "Government Of Chhattisgarh Tender ... More The Government Of Chhattisgarh has issued a formal invitation for competitive bids for Publication Of Expression Of I",
+   "state_hint": "Dhamtari, Chhattisgarh",
+   "closing": "2026-11-16",
+   "card_closing": "2026-11-16",
+   "closing_mismatch": false,
+   "value_text": "Refer Documents",
+   "value_rs": null,
+   "emd": "Refer Documents",
+   "doc_fee": "Refer Documents",
+   "mode": "",
+   "issuer_type": "Government Of Chhattisgarh Tender ... More The Government Of Chhattisgarh has issued a formal invitation for competitive bids for Publication Of Expression Of I",
+   "detail_fetched": true,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_fit": 1,
+   "g_fcra": "no",
+   "g_reason": "Operating RIPA center for rural livelihood skilling and enterprise development.",
+   "first_seen": "2026-11-13",
+   "tier": 2,
+   "notice_text": "",
+   "notice_how": "",
+   "notice_error": "no document linked on the aggregator page",
+   "days_left": 0,
+   "prio": "C",
+   "critic": {
+    "id": "3fd458d5-8877-4ff2-88c1-23bad3860af0",
+    "what_it_is": "Developing the RIPA center, operating manufacturing livelihoods, providing employment, and ensuring maintenance and security in Chhattisgarh.",
+    "work_kind": "other",
+    "ngo_eligibility": "not_stated",
+    "requirements": [],
+    "needs_we_lack": [],
+    "strongest_objection": "Involves commercial center development, manufacturing, and facility maintenance outside CHES scope.",
+    "ches_can_apply": "maybe",
+    "main_purpose": "non_social",
+    "confidence": "low",
+    "verdict_reason": "Commercial rural industrial park operations and facility maintenance; notice text unavailable."
+   },
+   "risks": [
+    "Involves commercial center development, manufacturing, and facility maintenance outside CHES scope.",
+    "main purpose is not social-sector (a keyword like IEC/awareness matched, the work is industrial/infra/finance): graded C",
+    "issuer's notice not read by the radar (no document linked on the aggregator page): grade is from the aggregator summary only"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": true,
+   "needs": [],
+   "requirements": [],
+   "fit": "Commercial rural industrial park operations and facility maintenance; notice text unavailable.",
+   "what": "Developing the RIPA center, operating manufacturing livelihoods, providing employment, and ensuring maintenance and security in Chhattisgarh.",
+   "ngo": "not_stated",
+   "regraded": {
+    "on": "2026-11-16",
+    "old": "C"
+   },
+   "first_alert": "2026-11-13"
+  },
+  "haryanastateaidscontrolsocietyhsacsapplicationsfro|2026-11-20": {
+   "kind": "seed",
+   "source": "TenderDetail",
+   "id": "58190197",
+   "url": "https://haryanahealth.gov.in/notice/  (also see UNI report https://www.uniindia.com/north-india/health-haryana-ngo-hiv/221773 and TenderDetail https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58190197/40a1ba9e059f9c5ff20f4eae2c060d4d)",
+   "urls": [
+    "https://haryanahealth.gov.in/notice/  (also see UNI report https://www.uniindia.com/north-india/health-haryana-ngo-hiv/221773 and TenderDetail https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58190197/40a1ba9e059f9c5ff20f4eae2c060d4d)"
+   ],
+   "title": "Haryana State AIDS Control Society (HSACS): applications from NGOs/CBOs for HIV care and support services across 13 districts",
+   "description": "Haryana State AIDS Control Society (HSACS): applications from NGOs/CBOs for HIV care and support services across 13 districts",
+   "authority": "Haryana State AIDS Control Society / Health & Family Welfare Dept, Panchkula",
+   "tender_no": "",
+   "location": "13 districts of Haryana (zones)",
+   "state_hint": "13 districts of Haryana (zones)",
+   "closing": "2026-11-20",
+   "card_closing": "2026-11-20",
+   "closing_mismatch": false,
+   "value_text": "",
+   "value_rs": null,
+   "emd": "",
+   "doc_fee": "",
+   "mode": "",
+   "issuer_type": "",
+   "detail_fetched": false,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_fit": null,
+   "g_fcra": null,
+   "g_reason": "",
+   "first_seen": "2026-11-09",
+   "tier": 1,
+   "notice_text": "",
+   "notice_how": "",
+   "notice_error": "no document linked on the aggregator page",
+   "days_left": 4,
+   "prio": "B",
+   "critic": {
+    "id": "58190197",
+    "what_it_is": "Applications from NGOs and CBOs for providing HIV care and support services across 13 districts in Haryana.",
+    "work_kind": "ngo_selection_or_empanelment",
+    "ngo_eligibility": "allowed",
+    "requirements": [],
+    "needs_we_lack": [],
+    "strongest_objection": "Managing HIV care and support operations across 13 separate district zones in Haryana.",
+    "ches_can_apply": "yes",
+    "main_purpose": "social",
+    "confidence": "medium",
+    "verdict_reason": "Directly invites NGOs for HIV care and support services in Haryana matching CHES core capabilities."
+   },
+   "risks": [
+    "Managing HIV care and support operations across 13 separate district zones in Haryana."
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "needs": [],
+   "requirements": [],
+   "fit": "Directly invites NGOs for HIV care and support services in Haryana matching CHES core capabilities.",
+   "what": "Applications from NGOs and CBOs for providing HIV care and support services across 13 districts in Haryana.",
+   "ngo": "allowed",
+   "regraded": {
+    "on": "2026-11-16",
+    "old": "A"
+   },
+   "first_alert": "2026-11-09",
+   "last_checked": "2026-11-18"
+  },
+  "upstateaidscontrolsocietyeoitoselectngoscbostrusts|2026-11-21": {
+   "kind": "seed",
+   "description": "UP State AIDS Control Society: EoI to select NGOs/CBOs/Trusts for 6 Care and Support Centres (HIV/AIDS), FY 2026-27",
+   "title": "UP State AIDS Control Society: EoI to select NGOs/CBOs/Trusts for 6 Care and Support Centres (HIV/AIDS), FY 2026-27",
+   "what": "UP State AIDS Control Society: EoI to select NGOs/CBOs/Trusts for 6 Care and Support Centres (HIV/AIDS), FY 2026-27",
+   "authority": "Uttar Pradesh State AIDS Control Society (UPSACS), Lucknow",
+   "location": "Meerut, Gorakhpur, Aligarh, Varanasi, Lucknow, Prayagraj zones, Uttar Pradesh",
+   "closing": "2026-11-21",
+   "prio": "A",
+   "foreign": false,
+   "fcra_tag": "",
+   "urls": [
+    "https://upsacs.up.gov.in/Welcome/newslists  (PDF: https://upsacs.up.gov.in/assets/admin/news/0a51d306bebfbe18e565b1474fe0045c.pdf, page 1 is a scanned image)"
+   ],
+   "fit": "HIV/AIDS counselling, psychosocial support, outreach, linkages to welfare schemes: CHES's HIV/AIDS work (MITWA with Delhi govt) and health outreach. Highest fit found.",
+   "risks": [
+    "CHES turnover, number of audited years, and NITI Aayog Darpan registration are NOT on file: confirm with Raghav Bhaiya before deciding",
+    "A CSC runs in a zone with staff (Outreach Workers); CHES has partners but no direct UP office: needs a UP partner or a local office"
+   ],
+   "ngo": "YES: registered NGOs/CBOs/Trusts (Societies Act 1860) active in community work",
+   "first_alert": "2026-11-09",
+   "source": "seed",
+   "value_text": "Domestic budget (NACP); 1 year contract, extendable 1 year; budget per CSC not stated in the EoI"
+  },
+  "tenderforrequestforproposalrfpforselectionofagency|2026-11-11": {
+   "kind": "seed",
+   "description": "Tender for Request For Proposal (Rfp) For Selection Of Agency For Execution Of Selected Information, Education And Communication (Iec) Activities Under Swachh Bharat Mission-Urban 2.0 (Sbm-U 2.0)",
+   "title": "Tender for Request For Proposal (Rfp) For Selection Of Agency For Execution Of Selected Information, Education And Communication (Iec) Activities Under Swachh Bharat Mission-Urban 2.0 (Sbm-U 2.0)",
+   "what": "Tender for Request For Proposal (Rfp) For Selection Of Agency For Execution Of Selected Information, Education And Communication (Iec) Activities Under Swachh B",
+   "authority": "Urban Local Bodies",
+   "location": "Yamunanagar → Haryana",
+   "closing": "2026-11-11",
+   "prio": "B",
+   "foreign": false,
+   "fcra_tag": "",
+   "urls": [
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58350872/56a1798e17093a07b312486b956ba869"
+   ],
+   "fit": "IEC campaigns and community outreach under Swachh Bharat align directly with CHES's core expertise and Haryana partner network.",
+   "risks": [
+    "CHES works in Haryana only through partners rather than direct field infrastructure in Yamunanagar."
+   ],
+   "ngo": "not_stated",
+   "first_alert": "2026-11-09",
+   "source": "seed",
+   "value_text": "Ref. Documents"
+  },
+  "tenderforrfpengagementofagenciesforsurakshayatrari|2026-11-11": {
+   "kind": "seed",
+   "description": "Tender For Rfp - Engagement Of Agencies For Suraksha Yatra (Ri Communication Campaign Through Mobile Van With Led)",
+   "title": "Tender For Rfp - Engagement Of Agencies For Suraksha Yatra (Ri Communication Campaign Through Mobile Van With Led)",
+   "what": "Tender For Rfp - Engagement Of Agencies For Suraksha Yatra (Ri Communication Campaign Through Mobile Van With Led)",
+   "authority": "adventist development and relief agency india",
+   "location": "→ Uttar Pradesh",
+   "closing": "2026-11-11",
+   "prio": "B",
+   "foreign": false,
+   "fcra_tag": "INGO (ADRA India): FCRA likely",
+   "urls": [
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58412210/9731476e625927c1148d3e8bcc4d111e"
+   ],
+   "fit": "Immunization IEC matches CHES health expertise in Uttar Pradesh, but mobile LED van logistics requires specialized vendor support.",
+   "risks": [
+    "Buyer is ADRA, a foreign-funded INGO: funds likely foreign contribution, so CHES may need FCRA",
+    "Requires mobilizing mobile LED vans, demanding vehicle and specialized audio-visual fabrication CHES does not own."
+   ],
+   "ngo": "allowed",
+   "first_alert": "2026-11-09",
+   "source": "seed",
+   "value_text": "Ref. Documents"
+  },
+  "tenderforprocurementofeventmanagementservicesforor|2026-11-12": {
+   "kind": "seed",
+   "description": "Tender For Procurement Of Event Management Services For Organizing Awareness Sessions And Workshops Related To Menstrual Hygiene, Reproductive Health, Sexual Disease Awareness, Menopause Management, B",
+   "title": "Tender For Procurement Of Event Management Services For Organizing Awareness Sessions And Workshops Related To Menstrual Hygiene, Reproductive Health, Sexual Disease Awareness, Menopause Management, B",
+   "what": "Tender For Procurement Of Event Management Services For Organizing Awareness Sessions And Workshops Related To Menstrual Hygiene, Reproductive Health, Sexual Di",
+   "authority": "women and child development department",
+   "location": "Bikaner → Rajasthan",
+   "closing": "2026-11-12",
+   "prio": "B",
+   "foreign": false,
+   "fcra_tag": "",
+   "urls": [
+    "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58428569/9671c4505e552774ec0343c7a1d4bbe6"
+   ],
+   "fit": "Subject matter aligns with CHES women health work in Rajasthan, but event management classification creates slight uncertainty.",
+   "risks": [
+    "Framed as event management procurement, which may restrict eligibility to commercial event firms rather than registered NGOs."
+   ],
+   "ngo": "not_stated",
+   "first_alert": "2026-11-09",
+   "source": "seed",
+   "value_text": "2.88 Lakhs"
+  },
+  "rfponboardingaconsultingagencytoconductabaselinest|": {
+   "kind": "notice-board",
+   "source": "SAMS-STC RFP & Tender Hub",
+   "source_name": "SAMS-STC RFP & Tender Hub",
+   "id": "cc1013a1:rfponboardingaconsultingagencytoconducta",
+   "url": "https://www.samsstc.com/rfp-tender/rfp-tender-description/rfp-onboarding-a-consulting-agency-to-conduct-a-baseline-study-of-the-programme-strengthening-schoolbased-vocational-education-in-bahraich-aga-khan-foundation-india/1316",
+   "urls": [
+    "https://www.samsstc.com/rfp-tender/rfp-tender-description/rfp-onboarding-a-consulting-agency-to-conduct-a-baseline-study-of-the-programme-strengthening-schoolbased-vocational-education-in-bahraich-aga-khan-foundation-india/1316",
+    "https://www.samsstc.com/rfp-tender",
+    "https://www.samsstc.com/rfp-tender/rfp-list?Query=education",
+    "https://www.samsstc.com/rfp-tender/rfp-list"
+   ],
+   "title": "RFP - Onboarding a consulting agency to Conduct a Baseline Study of the programme Strengthening School-based Vocational Education in Bahraich...",
+   "description": "RFP - Onboarding a consulting agency to Conduct a Baseline Study of the programme Strengthening School-based Vocational Education in Bahraich...",
+   "authority": "SAMS-STC RFP & Tender Hub",
+   "location": "",
+   "closing": "",
+   "deadline_shown": "",
+   "tier": 0,
+   "value_text": "",
+   "value_rs": null,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_reason": "Baseline study on school education in Uttar Pradesh where CHES operates with partners.",
+   "quote": "RFP - Onboarding a consulting agency to Conduct a Baseline Study of the programme Strengthening School-based Vocational Education in Bahraich...",
+   "first_seen": "2026-11-10",
+   "prio": "B",
+   "critic": null,
+   "risks": [
+    "notice document not opened by the radar: eligibility and deadline come from the board listing only",
+    "no deadline found in the listing: open the notice"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "fit": "Baseline study on school education in Uttar Pradesh where CHES operates with partners.",
+   "what": "RFP - Onboarding a consulting agency to Conduct a Baseline Study of the programme Strengthening School-based Vocational Education in Bahraich...",
+   "ngo": "unclear",
+   "first_alert": "2026-11-10"
+  },
+  "regardingdesigningateacherawarenessprogramworkshop|": {
+   "kind": "notice-board",
+   "source": "Department of School Education Punjab / Samagra Shiksha",
+   "source_name": "Department of School Education Punjab / Samagra Shiksha",
+   "id": "7f87e0ff:regardingdesigningateacherawarenessprogr",
+   "url": "http://download.ssapunjab.org/sub/instructions/2026/Nov/Regarding%20designing%20a%20Teacher%20Awareness%20Program%20workshop%20for%20teacher%20of%20high%20and%20senior%20secondary%20schools%20under%20the%20War%20on%20Drugs%20campaign.--------SCERT.pdf",
+   "urls": [
+    "http://download.ssapunjab.org/sub/instructions/2026/Nov/Regarding%20designing%20a%20Teacher%20Awareness%20Program%20workshop%20for%20teacher%20of%20high%20and%20senior%20secondary%20schools%20under%20the%20War%20on%20Drugs%20campaign.--------SCERT.pdf",
+    "http://www.ssapunjab.org/subpages/instructions.html"
+   ],
+   "title": "Regarding designing a Teacher Awareness Program workshop for teacher of high and senior secondary schools under the War on Drugs campaign.--------SCERT",
+   "description": "Regarding designing a Teacher Awareness Program workshop for teacher of high and senior secondary schools under the War on Drugs campaign.--------SCERT",
+   "authority": "Department of School Education Punjab / Samagra Shiksha",
+   "location": "Punjab",
+   "closing": "",
+   "deadline_shown": "",
+   "tier": 1,
+   "value_text": "",
+   "value_rs": null,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_reason": "Punjab school workshop on drug awareness aligns with CHES de-addiction focus.",
+   "quote": "Regarding designing a Teacher Awareness Program workshop for teacher of high and senior secondary schools under the War on Drugs campaign.--------SCERT",
+   "first_seen": "2026-11-11",
+   "prio": "B",
+   "critic": null,
+   "risks": [
+    "notice document not opened by the radar: eligibility and deadline come from the board listing only",
+    "no deadline found in the listing: open the notice"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "fit": "Punjab school workshop on drug awareness aligns with CHES de-addiction focus.",
+   "what": "Regarding designing a Teacher Awareness Program workshop for teacher of high and senior secondary schools under the War on Drugs campaign.--------SCERT",
+   "ngo": "unclear",
+   "first_alert": "2026-11-11"
+  },
+  "rfplivelihoodsandcareeconomyarapidassessmentoflive|2026-11-22": {
+   "kind": "notice-board",
+   "source": "DevNetJobsIndia RFP & Assignments",
+   "source_name": "DevNetJobsIndia RFP & Assignments",
+   "id": "b05a0ecd:rfplivelihoodsandcareeconomyarapidassess",
+   "url": "https://devnetjobsindia.org/rfp_assignments.aspx",
+   "urls": [
+    "https://devnetjobsindia.org/rfp_assignments.aspx"
+   ],
+   "title": "RFP - Livelihoods and Care Economy: A Rapid Assessment of Livelihood Oppor...",
+   "description": "RFP - Livelihoods and Care Economy: A Rapid Assessment of Livelihood Oppor...",
+   "authority": "DevNetJobsIndia RFP & Assignments",
+   "location": "",
+   "closing": "2026-11-22",
+   "deadline_shown": "22 Nov 2026",
+   "tier": 0,
+   "value_text": "",
+   "value_rs": null,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_reason": "Assessment study on care economy aligns with CHES women and senior care experience.",
+   "quote": "RFP - Livelihoods and Care Economy: A Rapid Assessment of Livelihood Oppor... Apply by: 22 Nov 2026",
+   "first_seen": "2026-11-12",
+   "prio": "B",
+   "critic": null,
+   "risks": [
+    "notice document not opened by the radar: eligibility and deadline come from the board listing only"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "fit": "Assessment study on care economy aligns with CHES women and senior care experience.",
+   "what": "RFP - Livelihoods and Care Economy: A Rapid Assessment of Livelihood Oppor...",
+   "ngo": "unclear",
+   "first_alert": "2026-11-12"
+  },
+  "rfpjhpiegocorporationproductionof77hybridmodulesfo|2026-11-25": {
+   "kind": "notice-board",
+   "source": "DevNetJobsIndia RFP & Assignments",
+   "source_name": "DevNetJobsIndia RFP & Assignments",
+   "id": "b05a0ecd:rfpjhpiegocorporationproductionof77hybri",
+   "url": "https://devnetjobsindia.org/rfp_assignments.aspx",
+   "urls": [
+    "https://devnetjobsindia.org/rfp_assignments.aspx"
+   ],
+   "title": "RFP- Jhpiego Corporation – Production of 77 Hybrid Modules for B.Sc. Nursi...",
+   "description": "RFP- Jhpiego Corporation – Production of 77 Hybrid Modules for B.Sc. Nursi...",
+   "authority": "DevNetJobsIndia RFP & Assignments",
+   "location": "",
+   "closing": "2026-11-25",
+   "deadline_shown": "25 Nov 2026",
+   "tier": 0,
+   "value_text": "",
+   "value_rs": null,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_reason": "Production of nursing training modules aligns with CHES health education and training experience.",
+   "quote": "RFP- Jhpiego Corporation – Production of 77 Hybrid Modules for B.Sc. Nursi... Apply by: 25 Nov 2026",
+   "first_seen": "2026-11-12",
+   "prio": "B",
+   "critic": null,
+   "risks": [
+    "notice document not opened by the radar: eligibility and deadline come from the board listing only"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "fit": "Production of nursing training modules aligns with CHES health education and training experience.",
+   "what": "RFP- Jhpiego Corporation – Production of 77 Hybrid Modules for B.Sc. Nursi...",
+   "ngo": "unclear",
+   "first_alert": "2026-11-12"
+  },
+  "rfpevaluationoftheleadershipdevelopmentprogram|": {
+   "kind": "notice-board",
+   "source": "DevNetJobsIndia RFP & Assignments",
+   "source_name": "DevNetJobsIndia RFP & Assignments",
+   "id": "b05a0ecd:rfpevaluationoftheleadershipdevelopmentp",
+   "url": "https://devnetjobsindia.org/rfp_assignments.aspx",
+   "urls": [
+    "https://devnetjobsindia.org/rfp_assignments.aspx"
+   ],
+   "title": "RFP - Evaluation of the Leadership Development Program",
+   "description": "RFP - Evaluation of the Leadership Development Program",
+   "authority": "DevNetJobsIndia RFP & Assignments",
+   "location": "",
+   "closing": "",
+   "deadline_shown": "",
+   "tier": 0,
+   "value_text": "",
+   "value_rs": null,
+   "g_type": "service_rfp_eoi",
+   "g_ngo": "maybe",
+   "g_reason": "Program evaluation RFP open to civil society organizations with educational program evaluation experience.",
+   "quote": "RFP - Evaluation of the Leadership Development Program",
+   "first_seen": "2026-11-12",
+   "prio": "B",
+   "critic": null,
+   "risks": [
+    "notice document not opened by the radar: eligibility and deadline come from the board listing only",
+    "no deadline found in the listing: open the notice"
+   ],
+   "fcra_tag": "",
+   "foreign": false,
+   "late": false,
+   "fit": "Program evaluation RFP open to civil society organizations with educational program evaluation experience.",
+   "what": "RFP - Evaluation of the Leadership Development Program",
+   "ngo": "unclear",
+   "first_alert": "2026-11-12"
+  }
+ },
+ "sent": {
+  "haryanastateaidscontrolsocietyhsacsapplicationsfro|2026-11-20": "2026-11-09",
+  "upstateaidscontrolsocietyeoitoselectngoscbostrusts|2026-11-21": "2026-11-09",
+  "tenderforrequestforproposalrfpforselectionofagency|2026-11-11": "2026-11-09",
+  "tenderforrfpengagementofagenciesforsurakshayatrari|2026-11-11": "2026-11-09",
+  "tenderforprocurementofeventmanagementservicesforor|2026-11-12": "2026-11-09",
+  "tenderforregardingtheoperationofprivatenonsubsidiz|": "2026-11-10",
+  "rfponboardingaconsultingagencytoconductabaselinest|": "2026-11-10",
+  "categoryhiringofyogaandmeditationservicesasperatcl|2026-11-13": "2026-11-11",
+  "regardingdesigningateacherawarenessprogramworkshop|": "2026-11-11",
+  "shortdatedtenderdistributionofclothbagsclothbagsup|2026-11-13": "2026-11-12",
+  "shortdatedtenderbidsareinvitedforsurveyormarketres|2026-11-12": "2026-11-12",
+  "rfplivelihoodsandcareeconomyarapidassessmentoflive|2026-11-22": "2026-11-12",
+  "rfpjhpiegocorporationproductionof77hybridmodulesfo|2026-11-25": "2026-11-12",
+  "rfpevaluationoftheleadershipdevelopmentprogram|": "2026-11-12",
+  "publicationofexpressionofinteresteoitenderforcomme|2026-11-16": "2026-11-13"
+ },
+ "seen_cards": {
+  "58358057": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "58323014": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "58344399": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "57351263": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "58281027": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "58368622": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "58344808": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-08",
+   "src": "seed"
+  },
+  "58316842": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58295788": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58264106": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58200736": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58263049": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58305327": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58270015": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58218502": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58220150": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58292890": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58353768": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "57837102": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  },
+  "58263047": {
+   "first_seen": "2026-11-08",
+   "closes": "2026-11-09",
+   "src": "seed"
+  }
+ },
+ "pending_cards": [],
+ "pending_critic": [],
+ "pages": {},
+ "runs": {},
+ "last_success": "2026-11-18T19:57:11"
+}

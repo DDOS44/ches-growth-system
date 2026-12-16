@@ -1,0 +1,1729 @@
+{
+ "version": 1,
+ "built_from": "csr-company-scan (Nov 2026) + context/igl-csr",
+ "rules": [
+  "Watch public pages only. Never log in, register or submit.",
+  "verified.state starts 'no' except for the routes read field by field; the S3 first run sets yes/no with a quote.",
+  "Every fact keeps its source and quote; nothing here is a guess."
+ ],
+ "companies": [
+  {
+   "id": "indian_oil_corporation",
+   "name": "Indian Oil Corporation (IOCL)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open application form, submission portal, or proposal email found on official CSR pages; CSR projects are formulated annually through need assessments approved by the Board.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, education, environment sustainability, rural development, sanitation, promotion of sports, and protection of national heritage",
+   "geography": "Pan-India, with emphasis on operational areas, refineries, pipelines, and Aspirational Districts",
+   "eligibility": "Section 8 company, registered public trust, or registered society with 12A, 80G, CSR-1 registration, and established track record of at least 3 years in undertaking similar activities",
+   "notes": "Checked https://iocl.com/, /pages/csr-overview, /pages/indianoil-foundation-overview, /pages/board-approved-csr-projects, and IndianOils_Sustainability_and_CSR_Policy.pdf. No public proposal submission portal or application route is hosted.",
+   "quote": "The Action Plan for undertaking CSR activities shall be formulated annually, based on the following guiding principles: Selection: (i) Need Assessment / Baseline Survey",
+   "urls": [
+    {
+     "url": "https://iocl.com/download/IndianOils_Sustainability_and_CSR_Policy.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Legally open to CHES, but money goes to big institutions and the company's own plants; no window",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 1. IOCL (Indian Oil Corporation)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "gail_limited",
+   "name": "GAIL (India) Limited",
+   "group": "psu",
+   "route_state": "open_portal",
+   "how_to_apply": "Register and log in via the GAIL Sahaj CSR Implementing Agency Registration & Proposal Management Portal using registered email and OTP to submit project proposals online.",
+   "deadline": "none stated",
+   "focus_areas": "Health (GAIL AROGYA), Education & Skill (GAIL Ujjawal), Reducing inequalities (GAIL Saksham), Environment (GAIL Harit), Heritage & Culture (GAIL Dharohar), Armed Forces Veterans & Dependents (GAIL Shakti), Sports (GAIL Josh), Contribution to funds/SSE (GAIL Sahyog), Scientific Development (GAIL Vigyan), Rural Development (GAIL Unnati), Slum Development (GAIL Uday), Disaster Management (GAIL Ashray)",
+   "geography": "Primarily communities around GAIL work centres and rural areas",
+   "eligibility": "Implementing Agency (NGO) with statutory compliance; helpdesk at csrhelpdesk@gail.co.in",
+   "notes": "Official CSR page https://www.gailonline.com/csr.html directly links to 'GAIL Sahaj - CSR Portal for NGOs' (https://gailebank.gail.co.in/CSR_NGO/Home/Index) and provides 'Standard Proposal Format'.",
+   "quote": "GAIL (India) Limited CSR Implementing Agency Registration & Proposal Management Portal ... Implementing Agency (NGO) NGO Login",
+   "urls": [
+    {
+     "url": "https://gailebank.gail.co.in/CSR_NGO/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.gailonline.com/pdf/StandardProposalformat.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "yes",
+    "how": "portal, format PDF and DPE OM read, 2026-11 deep read",
+    "date": "2026-11"
+   },
+   "source": "deep-read-open-routes.md: 3. GAIL (India) Ltd",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "ntpc_limited",
+   "name": "NTPC Limited",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open application form, submission portal, or proposal email found on official CSR pages; CSR activities are identified through periodic need assessment surveys and inputs from local panchayats and district administrations.",
+   "deadline": "none stated",
+   "focus_areas": "Education, health, safe drinking water, capacity building, women empowerment, sanitation, and empowerment of physically challenged persons",
+   "geography": "Vicinity of NTPC power stations, projects, plants, and surrounding rural communities across India",
+   "eligibility": "Entities under Section 8, registered public trust, or registered society with 12A, 80G, CSR Registration Number, and at least three years established track record in similar activities",
+   "notes": "Checked https://ntpc.co.in/about-us/corporate-functions/corporate-citizenship/corporate-social-responsibility, /approach-process, /ntpc-foundation, and NTPC Policy for CSR 2022-Revised. No public proposal submission portal or application route exists.",
+   "quote": "NTPC's CSR Activities are: Identified through need assessment survey periodically and/or inputs from panchayat, district administration, neighbourhood community, various stakeholders including public representatives, Village Development Advisory Committee (VDAC)",
+   "urls": [
+    {
+     "url": "https://ntpc.co.in/about-us/corporate-functions/corporate-citizenship/corporate-social-responsibility/approach-process",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://ntpc.co.in/sites/default/files/inline-files/NTPC%20Policy%20for%20CSR%202022-Revised%20%281%29.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Best of the power PSUs because Dadri health camps are a documented NGO-delivered activity near Delhi, but selection is station-driven and invitation-",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 2. NTPC",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "bharat_petroleum",
+   "name": "Bharat Petroleum (BPCL)",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Download the BPCL CSR proposal format from the Contact Us page, fill it out with organizational details and project budget, and email it to bpclcsr@bharatpetroleum.in.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Water Conservation, Skill Development, Health and Sanitation, Community Development, Environment Sustainability",
+   "geography": "Pan-India, with emphasis on surrounding communities / vicinity of business operations and remote/rural areas",
+   "eligibility": "Trust Deed/Certificate of Incorporation, CSR-1, 12A, 80G, PAN, audited statements and ITR for last 3 financial years",
+   "notes": "Downloadable PDF template provided on official CSR Contact Us page; email submissions accepted at bpclcsr@bharatpetroleum.in.",
+   "quote": "CLICK HERE FOR BPCL CSR PROPOSAL FORMAT In case, you have queries, suggestions or feedback, you may write to the BPCL CSR Team at bpclcsr[at]bharatpetroleum[dot]in",
+   "urls": [
+    {
+     "url": "https://www.bharatpetroleum.in/csr/contact-us.aspx",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.bharatpetroleum.in/images/files/csr-proposal-formats(2).pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "yes",
+    "how": "contact page and proposal form read, 2026-11 deep read",
+    "date": "2026-11"
+   },
+   "source": "deep-read-open-routes.md: 4. BPCL (Bharat Petroleum Corporation Ltd)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "hindustan_petroleum",
+   "name": "Hindustan Petroleum (HPCL)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open application form, email submission route, or portal for unsolicited NGO proposals exists on HPCL's CSR portal or policy document.",
+   "deadline": "none stated",
+   "focus_areas": "Child-Care, Education, Healthcare, Skill Development, Environment & Community Development, Sports",
+   "geography": "Pan-India, prioritizing areas near refineries (Mumbai, Visakhapatnam), marketing zones, and aspirational districts",
+   "eligibility": "CSR-1 registration, minimum 3 years experience post-registration with established track record; working with Govt/PSE preferred",
+   "notes": "Checked /corporate-social-responsibility and HPCL CSR Policy PDF. Committees review proposals generated internally from various HPCL locations; no public proposal submission route published.",
+   "quote": "Review the proposals for CSR projects/programs/activities received from various locations.",
+   "urls": [
+    {
+     "url": "https://www.hindustanpetroleum.com/corporate-social-responsibility",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://hindustanpetroleum.com/images/pdf/HPCL_CSR_Policy_wef%2020052021.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Flagship projects are locked with national partners; a small local proposal via a regional office is the only plausible path",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 3. HPCL",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "ongc",
+   "name": "ONGC",
+   "group": "psu",
+   "route_state": "open_portal",
+   "how_to_apply": "Agencies must register on the ONGC-CSR portal (ongccsr.co.in) selecting their operational work center, then log in using email OTP to submit project proposals.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare & Sanitation, Education & Skill Development, Environment & Sustainability, Rural Development",
+   "geography": "Specific ONGC operational work centers across India (e.g., Delhi/NCR, Hazira, Ankleshwar, Dehradun, Assam, etc.)",
+   "eligibility": "Registered agency, CSR-1 registration, 12A and 80G certificates (or MOA/AOA), 3 years audited accounts, NITI Aayog Darpan ID",
+   "notes": "Dedicated digital portal (ongccsr.co.in) with formal agency registration and login workflow for proposal submission.",
+   "quote": "Proposals are accepted only through agency that are registered with ONGC",
+   "urls": [
+    {
+     "url": "https://ongccsr.co.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://ongccsr.co.in/pages/pdf/ongc_csr.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "yes",
+    "how": "portal and PDF read, 2026-11 deep read",
+    "date": "2026-11"
+   },
+   "source": "deep-read-open-routes.md: 2. ONGC (Oil and Natural Gas Corporation)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "oil_india_limited",
+   "name": "Oil India Limited",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No public application portal or open proposal submission route found on OIL's website or CSR policy document.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare and Sanitation, Education, Women Empowerment, Skill and Capacity Building, Sustainable Livelihood, Environment",
+   "geography": "Operational areas primarily in Assam, Arunachal Pradesh, Mizoram, Rajasthan, Andhra Pradesh",
+   "eligibility": "Entity compliant with Companies (CSR Policy) Rules; preference for operational areas",
+   "notes": "Checked website homepage CSR links and CSR & SD Policy 2024 PDF. Proposals are initiated/recommended internally via field headquarters committees; no open submission mechanism.",
+   "quote": "Below Board Level CSR & SD Committee at Fields’ Headquarters and other spheres shall recommend CSR proposals for approval as per laid down Delegation of Power",
+   "urls": [
+    {
+     "url": "https://www.oil-india.com/files/2025-09/OIL_CSR_and_SD_POLICY_2024.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO: Geography",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 4. Oil India",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "power_grid_corporation_of_india",
+   "name": "Power Grid Corporation of India",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open proposal submission form or NGO portal exists; CSR activities are executed via GeM/Works procurement policy or MoUs with government bodies.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare & Sanitation, Education & Skill Development, Rural Development & Infrastructure, Environment & Ecology",
+   "geography": "Areas in and around POWERGRID transmission lines, substations, and infrastructure projects across India",
+   "eligibility": "Entities under Section 8 / Trust / Society with 12A, 80G, CSR-1; selected via procurement/tender or MoU",
+   "notes": "Checked CSR portal pages and Rev_POWERGRID_CSR_policy.pdf. Activities are awarded via GeM or Corporation's Works & Procurement Policy rather than unsolicited NGO proposals.",
+   "quote": "The implementation of various activities will be normally done through placement of award by the Corporation through GeM of DGS&D and/or as per Works & Procurement Policy of the Corporation.",
+   "urls": [
+    {
+     "url": "https://www.powergrid.in/sites/default/files/inline-files/Rev_POWERGRID_CSR_policy.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: (leans NO) GeM/procurement route",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 5. Power Grid (POWERGRID)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "nhpc_limited",
+   "name": "NHPC Limited",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open proposal submission route found; CSR projects are identified internally via baseline/need assessment studies conducted by Regional/Project Heads.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Health, Sanitation, Rural development, Skill development, Environmental sustainability, Women empowerment",
+   "geography": "Within 25 km radius / host district of NHPC power stations and project locations (80% budget reserved)",
+   "eligibility": "MCA CSR-1 registration, audited accounts, verified track record",
+   "notes": "Checked /welcome/page/93.html and CSR-Sustainability Policy PDF. Schemes are internally identified through baseline surveys and local administration consultations.",
+   "quote": "Regional ED/Project Head/Unit Head... To identify CSR & Sustainability schemes, and prepare project proposal with physical and financial targets.",
+   "urls": [
+    {
+     "url": "https://www.nhpcindia.com/assests/pzi_public/gallery/1672294860hi.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: NGO route is acknowledged in policy but via panels; Faridabad HQ is local",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 6. NHPC",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "sjvn_limited",
+   "name": "SJVN Limited",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Complete the mandatory SJVN CSR Compliance Check List (Appendix-1 of CSR Policy), attach required financial/legal documents and affidavit, and submit to SJVN Foundation.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare & Hygiene, Education & Skill Development, Infrastructure, Women Empowerment, Sustainable Development",
+   "geography": "Project operational areas (Himachal Pradesh, Uttarakhand, Bihar, Maharashtra, Gujarat, etc.) and Pan-India",
+   "eligibility": "Trust/Society/Section 8 registered for at least 3 years, 12A/80G, audited accounts for 3 years, PAN, non-blacklisting affidavit",
+   "notes": "Comprehensive proposal submission checklist and format published in Appendix-1 of Corporate Social Responsibility and Sustainability Policy Revision-IV.",
+   "quote": "All the information sought is mandatory to be complied with. Failing which, proposal would be considered as incomplete and liable to be rejected.",
+   "urls": [
+    {
+     "url": "https://sjvn.nic.in/sites/default/files/2026-09/Corporate%20Social%20Responsibility%20and%20Sustainability%20Policy%20Revision-IV.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "all.jsonl (scan row; no deep-read section)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "rec_limited",
+   "name": "REC Limited",
+   "group": "psu",
+   "route_state": "open_email",
+   "how_to_apply": "Implementing agencies can submit CSR project proposals and partnership inquiries via email directly to the REC Foundation at recfoundation@recl.nic.in.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, Sanitation, Safe drinking water, Education, Skill development, Women empowerment, Environmental sustainability, Rural infrastructure",
+   "geography": "Pan-India, prioritizing aspirational districts, rural areas, and power sector project impact zones",
+   "eligibility": "Trust/Society/Section 8 company, CSR-1 registration, 12A/80G, 3 years audited statements, proven track record",
+   "notes": "Dedicated CSR arm REC Foundation accepts project proposals and inquiries directly via email at recfoundation@recl.nic.in.",
+   "quote": "आरईसी फाउंडेशन आरईसी लिमिटेड प्लॉट संख्या आई-4, सेक्टर 29, इफको चौक मेट्रो स्टेशन के पास, गुरुग्राम, हरियाणा 122001 ई-मेल: recfoundation@recl.nic.in",
+   "urls": [
+    {
+     "url": "https://recindia.com/connect",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://recindia.com/uploads/files/REC-CSR-Policy-071221--Hindi.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 10. REC Ltd / REC Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "power_finance_corporation",
+   "name": "Power Finance Corporation (PFC)",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Download the standard CSR Proposal - DPR Format, fill out project details and cost estimates, and send via email to cmd@pfcindia.com and hardcopy by post.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Skill development, Healthcare, Sanitation, Safe drinking water, Environmental sustainability, Rural development",
+   "geography": "Pan-India, with focus on aspirational districts and operational regions",
+   "eligibility": "Registered Trust/Society/Section 8, valid CSR-1, 12A/80G, GeM registration, 3 years audited accounts, consent letter",
+   "notes": "Downloadable CSR Proposal DPR Format PDF published on official CMS; email submissions sent to cmd@pfcindia.com.",
+   "quote": "The completed proposals through a Govt. agency / PSU may be sent in hardcopy by Post and by email to “Chairman and Managing Director, Power Finance COrporation Ltd... cmd@pfcindia.com",
+   "urls": [
+    {
+     "url": "https://pfcindia.co.in/en/csr",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://cms.pfcindia.co.in/media/documents/CSR_ROPOSAL_SUBMISSION_FORMAT.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "all.jsonl (scan row; no deep-read section)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "ireda",
+   "name": "IREDA",
+   "group": "psu",
+   "route_state": "open_portal",
+   "how_to_apply": "Register on the IREDA CSR portal (onlinela.ireda.in/OnlineCSR), log in, and submit the CSR proposal online following the checklist guidelines.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, Nutrition, Renewable energy, Energy efficiency, Clean technologies, Disaster resilience, Gender sensitivity, Skill enhancement",
+   "geography": "Pan-India, with emphasis on aspirational districts and renewable energy project areas",
+   "eligibility": "NGOs, trusts, societies, academic/public institutions with CSR-1, 12A/80G, PAN, audited financial statements",
+   "notes": "Dedicated 24/7 digital CSR portal (onlinela.ireda.in/OnlineCSR) with registration and proposal tracking workflow.",
+   "quote": "IREDA being committed to operate and grow in a socially and environmentally sustainable manner; aims to optimally contribute towards the overall benefit to the public at large",
+   "urls": [
+    {
+     "url": "https://onlinela.ireda.in/OnlineCSR/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://onlinela.ireda.in/OnlineCSR/Home/FormsChecklist",
+     "role": "form",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 11. IREDA (Indian Renewable Energy Development Agency)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "coal_india_limited",
+   "name": "Coal India Limited",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Download Form A (Checklist for organizational details) and Form B1 (Checklist for project details) from the CSR for Implementing Agencies section, and submit the proposal with required annexures to CIL or its subsidiaries.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, Education, Sanitation, Safe drinking water, Skill development, Rural infrastructure, Thalassemia support",
+   "geography": "Operational areas and mining field command areas across 8 subsidiary companies and Pan-India",
+   "eligibility": "Unique MCA CSR-1 registration, NITI Aayog Darpan ID, 80G, 3 years audited accounts, CA certificate of no profit/no loss, non-blacklisting certification",
+   "notes": "Official downloadable checklists (Form A and Form B1) provided under CSR for Implementing Agencies.",
+   "quote": "Form A: Checklist for organizational details of NGOs applying for CSR grant from CIL... Form B1: Checklist for submission of Project details by NGOs for CSR grant from CIL",
+   "urls": [
+    {
+     "url": "https://www.coalindia.in/departments/csr/csr-project-proposals/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://d3u7ubx0okog7j.cloudfront.net/documents/Revised_CIL_NGO_Checklist_May_2025.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NOT ELIGIBLE for Delhi; WITH FIX only near mines",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 13. Coal India Ltd (CIL) and subsidiaries (NCL, CCL, BCCL, SECL, WCL, ECL, MCL, NEC, CMPDI)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "bhel",
+   "name": "BHEL",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Prepare CSR proposal adhering strictly to BHEL's 8-page 'Format for preparing CSR Proposal' (Parts A, B, C and Annexures I & II) and submit to BHEL Corporate CSR or nearest manufacturing unit.",
+   "deadline": "none stated",
+   "focus_areas": "Inclusive India (hunger, poverty, vocational skills), Healthy India, Clean India (sanitation, drinking water), Educated India, Responsible India, Green India",
+   "geography": "Pan-India, with at least 75% focus on local areas surrounding BHEL manufacturing units, regions, and sites",
+   "eligibility": "Trust/Society/Section 8 registered for at least 3 years, valid 12A and 80G, MCA CSR-1 registration, non-blacklisting declaration (Annexure-II)",
+   "notes": "Detailed 8-page standardized proposal preparation template with specific annexures published on official website.",
+   "quote": "All the information sought in Part A, B (Agency related) & C (proposal related) are mandatory to be included in the proposal . Failing which, proposal would be considered as incomplete and liable to be rejected.",
+   "urls": [
+    {
+     "url": "https://www.bhel.com/sites/default/files/FormatforCSRProposal.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 12. BHEL (Bharat Heavy Electricals Ltd)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "sail",
+   "name": "SAIL (Steel Authority of India)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open application form or unsolicited proposal submission portal exists; CSR projects are planned internally in an Annual Action Plan by Plant/Unit CSR Apex groups.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, Mobile medical units, Education, Sanitation, Women empowerment/SHGs, Divyangjan assistance, Environmental sustainability, Sports & culture",
+   "geography": "Peripheries of steel plants, townships, and mines in Chhattisgarh, West Bengal, Odisha, Jharkhand, MP, and Aspirational Districts",
+   "eligibility": "MCA CSR-1, 12A/80G, verified track record; partners identified as per approved Annual Plan",
+   "notes": "Checked SAIL CSR website and Approved-SAIL-CSR-Policy-2021-20.pdf. Implementation is driven internally through plant-level units; no public open submission route.",
+   "quote": "The CSR activities/projects listed in the approved Annual Plan shall be implemented using internal resources or through an identified suitable agency",
+   "urls": [
+    {
+     "url": "https://sail.co.in/sites/default/files/Comp_policies/2023-05/Approved-SAIL-CSR-Policy-2021-20.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Open policy wording, wrong geography for a Delhi NGO",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 7. SAIL",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "bharat_electronics",
+   "name": "Bharat Electronics (BEL)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open proposal submission form or NGO portal exists on BEL's website or CSR policy; CSR projects are initiated and vetted internally.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Health care, Vocational skill development, Rural development, Environment/lake rejuvenation, Women empowerment",
+   "geography": "Local areas surrounding BEL manufacturing units (Bengaluru, Ghaziabad, Pune, Hyderabad, Machilipatnam, etc.) and Aspirational Districts",
+   "eligibility": "Trust/Society/Section 8, MCA CSR-1, 12A/80G; evaluated on project mode",
+   "notes": "Checked /csr/, /csr-initiatives/, and CSR-Policy-28.03.2023.pdf. No public proposal submission portal or email route published.",
+   "quote": "BEL undertakes Corporate Social Responsibility (CSR) activities in alignment with the Companies Act, 2013 and DPE guidelines.",
+   "urls": [
+    {
+     "url": "https://bel-india.in/csr/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://bel-india.in/wp-content/uploads/2023/03/CSR-Policy-28.03.2023.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Money goes into hospital equipment, not NGO programmes",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 8. BEL (Bharat Electronics)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "hal",
+   "name": "HAL (Hindustan Aeronautics)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open proposal submission route found; CSR projects are selected and formulated internally by Divisional/Complex CSR committees into an annual action plan.",
+   "deadline": "none stated",
+   "focus_areas": "Education & Vocational training, Healthcare & Sanitation, Rural development & Infrastructure, Women empowerment, Watershed management",
+   "geography": "Preference to local areas around HAL Divisions/Complexes (Bengaluru, Koraput, Nasik, Lucknow, Kanpur, Korwa, Tumakuru)",
+   "eligibility": "Registered trust/society/Section 8 company, MCA CSR-1 registration, 12A/80G",
+   "notes": "Checked /corporate-social-responsibility/94 and CSR_Policy_04.09.2026.pdf. Proposals are driven internally by division-level committees.",
+   "quote": "The CSR & SD Committee shall formulate and recommend to the Board, an annual action plan of the CSR Projects/ Activities",
+   "urls": [
+    {
+     "url": "https://hal-india.co.in/backend/eechoogn/2023/07/CSR_Policy_04.09.2026.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 9. HAL",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "nbcc",
+   "name": "NBCC (India)",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Fill out the online CSR Request Form on NBCC's website or send project proposals to NBCC CSR Division via email at csr@nbccindia.com.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Health, Nutrition, Infrastructure development, Sanitation, Protection of National Heritage, Art & Culture, Armed forces welfare",
+   "geography": "Pan-India, with first priority given to rural populace and communities near NBCC operational areas",
+   "eligibility": "Entities meeting MCA CSR-1 criteria, 3+ years track record, mandatory baseline survey/need assessment",
+   "notes": "Online CSR Request Form provided at csrform.aspx; direct email submissions to csr@nbccindia.com.",
+   "quote": "To submit CSR Proposal kindly fill this form: CSR Request Form CSR Proposals may be sent to NBCC (I) Ltd. CSR Division on email ID: csr@nbccindia.com",
+   "urls": [
+    {
+     "url": "https://www.nbccindia.in/webEnglish/csr.aspx",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.nbccindia.in/webEnglish/csrform.aspx",
+     "role": "form",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "yes",
+    "how": "form page read field by field, 2026-11 deep read",
+    "date": "2026-11"
+   },
+   "source": "deep-read-open-routes.md: 1. NBCC (India) Ltd",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "delhi_metro_rail_corporation",
+   "name": "Delhi Metro Rail Corporation",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open CSR grant funding application route found; DMRC's CSR station policy only covers permission for NGOs to display awareness campaigns at stations against security deposits.",
+   "deadline": "none stated",
+   "focus_areas": "Social awareness campaigns, Elderly care, Child welfare homes (station-based & peripheral partnerships)",
+   "geography": "Delhi-NCR (DMRC metro network)",
+   "eligibility": "Societies/Trusts registered for at least 3 years with 80G (non-commercial awareness campaigns only)",
+   "notes": "Checked /corporate-social-responsibility and Policy PDF. DMRC does not offer open grant funding applications; its CSR policy governs station space allocation for social campaigns.",
+   "quote": "Policy for promoting social causes at metro stations under DMRC's Corporate Social Responsibility (CSR)",
+   "urls": [
+    {
+     "url": "https://backend.delhimetrorail.com/documents/8607/POLICY-PROMOTING-SOCIAL-CAUSES-AT-UNDER_DMRCS-CORPORATE-SOCIAL-RESPONSIBILITY-_oxaoBwi.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO: (for funding) Useful only as free awareness space",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 10. Delhi Metro (DMRC)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "mahanagar_gas",
+   "name": "Mahanagar Gas (MGL)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No public application form, portal, or open proposal submission email found; CSR projects are planned internally under designated corporate initiatives.",
+   "deadline": "none stated",
+   "focus_areas": "MGL Vidya (education), MGL Hunar (skills), MGL Saksham (women empowerment), MGL Hariyali (environment), MGL Vikas (rural development), MGL Aarogya (health/sanitation)",
+   "geography": "Operational areas primarily in Mumbai, Mumbai Metropolitan Region (MMR), and Raigad district",
+   "eligibility": "NGO Darpan ID, MCA CSR-1, 12A/80G, verified track record; partner due diligence required",
+   "notes": "Checked website and official CSR Policy PDF. MGL executes CSR through identified partners; no unsolicited open application mechanism.",
+   "quote": "The activities will be monitored on the progress and developments against key parameters through quarterly programmatic and financial reports to be submitted by the implementing partners.",
+   "urls": [
+    {
+     "url": "https://www.mahanagargas.com:3000/_MGL-CSR_Policy_952a5a4889.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO: Geography",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 11. Mahanagar Gas (MGL)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "gujarat_gas",
+   "name": "Gujarat Gas",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open proposal submission form or public portal found; CSR activities are approved directly by the Board of Directors in and around operational areas.",
+   "deadline": "none stated",
+   "focus_areas": "Community support, Environmental sustainability, Crematorium gas supply, Healthcare, Education, Skill development",
+   "geography": "In and around areas of company operations in Gujarat and other operating cities",
+   "eligibility": "Entities under Section 8, Trust, Society with 12A/80G and at least 3 years established track record in similar activities",
+   "notes": "Checked /corporate-social-responsibility/ and GEL CSR policy PDF. Projects are executed via established institutional channels/state agencies.",
+   "quote": "This Policy will apply to CSR Activities approved by the Board of Directors, from time to time, and taken up for implementation preferably in and around the areas of its operations",
+   "urls": [
+    {
+     "url": "https://www.gujarat-energy.com/resources/downloads/corporate-social-responsibility-policy-w-e-f-14th-may-2026.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Outside Gujarat the CGD footprint is small and the CSR is \"around areas of operation\"",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 12. Gujarat Gas (now Gujarat Energy Limited)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "petronet_lng",
+   "name": "Petronet LNG",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No public application form or open proposal portal found on Petronet LNG or Petronet LNG Foundation websites.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Healthcare, Community Development, Entrepreneurship, Super 30/50 programs, Drinking water, Sanitation",
+   "geography": "Local area and areas around work centers/project sites (Dahej in Gujarat, Kochi in Kerala, Delhi)",
+   "eligibility": "MCA CSR-1 registration, 12A/80G, verifiable track record",
+   "notes": "Checked petronetlngfoundation.org and petronetlng.in/CSR.php. CSR is implemented through wholly-owned Section 8 subsidiary Petronet LNG Foundation without open application route.",
+   "quote": "These efforts are being undertaken preferably in the local area and areas around our work centers/ project sites. With the promulgation of new Companies Act 2013 and its mandatory provision under Section 135, this document is the revised CSR Policy",
+   "urls": [
+    {
+     "url": "http://petronetlngfoundation.org",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Delhi spend is real, access is not published",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 13. Petronet LNG",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "nmdc",
+   "name": "NMDC",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Prepare CSR proposal adhering to NMDC's Annexure-VIII format ('Specific Details required for examination of CSR proposals') and submit to NMDC CSR Foundation (NCF) at Head Office or Project levels.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Drinking Water, Health & Hygiene, Infrastructure, Integrated Village Development, Skill Development & Income Generation",
+   "geography": "Surrounding communities and areas around NMDC operational mines and work centers (Chhattisgarh, Karnataka, Madhya Pradesh) and Pan-India",
+   "eligibility": "Implementing agencies must have valid legal registration, 12A/80G, MCA Form CSR-1 registration number, proven track record",
+   "notes": "Annexure-VI defines working mechanism for proposals from NGOs; Annexure-VIII provides mandatory proposal submission proforma.",
+   "quote": "Proposals from NGO’s -> Proposals examined at NCF, H.O. Level... Proforma specifying the specific details required for examination of CSR proposals is given in Annexure – VIII.",
+   "urls": [
+    {
+     "url": "https://www.nmdc.co.in/csr/csr-regulations",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.nmdc.co.in/cms-admin/Upload/CSR_Regulation_Document/61b9bc771c504291966cf1665ddb2a03_20220105161056056.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "all.jsonl (scan row; no deep-read section)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "container_corporation_of_india",
+   "name": "Container Corporation of India (CONCOR)",
+   "group": "psu",
+   "route_state": "no_route",
+   "how_to_apply": "No open proposal submission form or public portal found; projects and external executing agencies are identified and assessed internally by Tier-II and Tier-I committees.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare & Sanitation, Education & Skill Development, Environmental Sustainability, Sports Promotion, Aspirational Districts",
+   "geography": "Areas around CONCOR logistics parks, terminals, and backward/Aspirational Districts across India",
+   "eligibility": "Registered entity with office in India, PAN, audited accounts, verifiable antecedents, documented 3 years track record",
+   "notes": "Checked website and official CSR Policy PDF. CONCOR identifies projects and executing agencies internally; no open unsolicited proposal window.",
+   "quote": "While identifying projects, the external agency who would execute the same would be identified. In case of project execution by NGOs/Voluntary organizations, the following minimum criteria need to be ensured",
+   "urls": [
+    {
+     "url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/twsSucpMNyem5rf_csrpolicy.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "REALISTIC: Only company here whose policy explicitly accepts proposals from executing agencies, Delhi headquarters, health and education focus, low bar. Spend s",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 14. CONCOR",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "hcl_foundation",
+   "name": "HCL Foundation",
+   "group": "foundation",
+   "route_state": "open_portal",
+   "how_to_apply": "Register your organization on the HCLTech Grant portal, complete the online application form with organizational profile and project abstract, and upload mandatory compliance documents.",
+   "deadline": "Edition XII cycle closed (annual cycle; portal reopens for next edition)",
+   "focus_areas": "Water, Biodiversity, Health and Education",
+   "geography": "Rural India (all over India)",
+   "eligibility": "Minimum 5 years functional existence; 12A/10(23C) and 80G registration; average expenditure of minimum ₹50 Lakhs for the last 3 financial years",
+   "notes": "HCLTech Grant portal at https://www.hclfoundation.org/hcltech-grant states Edition XII is closed, but the registration/login portal exists at /user/hcltech-grant/register. Partner Management System also at https://wf32.myhcl.com/partnerapp/.",
+   "quote": "Applicants fulfilling defined eligibility criteria are required to fill the online application form which includes organizational profile and project abstract along with some mandatory documents.",
+   "urls": [
+    {
+     "url": "https://www.hclfoundation.org/hcltech-grant/who-can-apply",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.hclfoundation.org/user/hcltech-grant/register",
+     "role": "form",
+     "kind": "page",
+     "public": false
+    }
+   ],
+   "ches_verdict": "HCLTech Grant NOT ELIGIBLE (Rs 50 L avg spend, rural); Uday RFPs opportunistic",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 15. HCL Foundation (HCLTech Grant, Uday, Samuday, Power of One, RFPs)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "maruti_suzuki",
+   "name": "Maruti Suzuki",
+   "group": "private",
+   "route_state": "no_route",
+   "how_to_apply": "No open CSR application route, portal, form, or email is available on the official website; CSR initiatives are implemented directly or through designated partners.",
+   "deadline": "none stated",
+   "focus_areas": "Road Safety, Skill Development, Community Development (healthcare, education, water & sanitation)",
+   "geography": "Areas around manufacturing plants (Haryana, Gujarat), Delhi NCR, and national level",
+   "eligibility": "not stated",
+   "notes": "Checked /corporate/about-us/csr and CSR project lists. No mechanism found for external NGOs to apply for funding.",
+   "quote": "MSIL’s CSR programs were conceptualised to address the pressing national issues and are aligned with the social development priorities.",
+   "urls": [
+    {
+     "url": "https://www.marutisuzuki.com/corporate/about-us/csr",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 15. Maruti Suzuki",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "hero_motocorp",
+   "name": "Hero MotoCorp (Hero We Care)",
+   "group": "private",
+   "route_state": "open_portal",
+   "how_to_apply": "NGOs can submit their project proposals by registering their organization through the Hero partner registration form on their contact/CSR page.",
+   "deadline": "none stated",
+   "focus_areas": "Greener initiatives (environment/water conservation), Safer initiatives (road safety), Equitable initiatives (education, skill development, healthcare)",
+   "geography": "Pan-India",
+   "eligibility": "not stated",
+   "notes": "Under 'Partner With Us' on csr.html, NGOs are invited to connect, linking to /en-in/company/contact-us.html?key1=csr where an organization registration form is provided.",
+   "quote": "We work in partnerships with nonprofit organisations, community-based organisations that are working to build a greener, safer and equitable world. If you work on these domain areas, write to us with your proposal.",
+   "urls": [
+    {
+     "url": "https://www.heromotocorp.com/en-in/company/csr.html",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.heromotocorp.com/en-in/company/contact-us.html?key1=csr",
+     "role": "form",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "all.jsonl (scan row; no deep-read section)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "dabur_india",
+   "name": "Dabur India",
+   "group": "private",
+   "route_state": "no_route",
+   "how_to_apply": "No open application form, portal, or proposal submission route is provided; CSR programs are primarily implemented through their own foundations (SUNDESH, Jivanti Welfare and Charitable Trust).",
+   "deadline": "none stated",
+   "focus_areas": "Eradicating hunger and poverty, promoting healthcare, ensuring environmental sustainability, promotion of education, promotion of Ayurveda, women empowerment, rural development",
+   "geography": "Around manufacturing plants, offices, and selected rural geographies across India",
+   "eligibility": "not stated",
+   "notes": "Checked /csr-at-dabur and Corporate Social Responsibility Policy. Policy states implementation is primarily internal/own trusts; no open application channel.",
+   "quote": "We will strive to implement the aforesaid CSR activities on our own to the extent possible. However, the principle implementers of our CSR activities would continue to be our foundation, Sustainable Development Society (Sundesh)",
+   "urls": [
+    {
+     "url": "https://www.dabur.com/dabur-policies-and-related-documents/corporate-social-responsibility-policy",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: Policy invites NGO partners in principle, but delivery is in-house",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 16. Dabur",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "jubilant_bhartia_foundation",
+   "name": "Jubilant Bhartia Foundation",
+   "group": "foundation",
+   "route_state": "no_route",
+   "how_to_apply": "No open CSR grant application form, portal, or proposal submission email exists for NGOs; partnerships are strategic and initiated by the foundation.",
+   "deadline": "none stated",
+   "focus_areas": "Education, healthcare, livelihood, social entrepreneurship, community development",
+   "geography": "Areas around Jubilant Bhartia Group manufacturing locations (UP, Uttarakhand, Gujarat, etc.)",
+   "eligibility": "not stated",
+   "notes": "Checked homepage, about-us/partnerships-and-collaboration, and tender page. The tender section only lists commercial procurement for ambulances.",
+   "quote": "Jubilant Foundation understands the importance of strategic partners in materializing the vision of our initiatives. We have therefore undertaken partnership with following organizations to operate with a wider approach.",
+   "urls": [
+    {
+     "url": "https://jubilantbhartiafoundation.com/about-us/partnerships-and-collaboration",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT: (worth one email)",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 17. Jubilant Bhartia Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "dlf_foundation",
+   "name": "DLF Foundation",
+   "group": "foundation",
+   "route_state": "open_form",
+   "how_to_apply": "NGOs can submit a collaboration inquiry through the 'Drop us a message' contact form on their Partner With Us page or email dlf-foundation@dlf.in.",
+   "deadline": "none stated",
+   "focus_areas": "Education (DLF CARES), Environment (green belts, water bodies), Healthcare, Social Sustainability, Rural Development, Sports Promotion",
+   "geography": "Delhi NCR, Gurugram, Haryana, and project locations",
+   "eligibility": "not stated",
+   "notes": "Partner with Us page specifically lists NGOs for collaboration and includes an online contact/submission form and direct email dlf-foundation@dlf.in.",
+   "quote": "Individuals/corporates or NGOs can participate in collaborating with the Foundation for student workshops/counselling to support personal well-being and holistic development of student including career guidance and support.",
+   "urls": [
+    {
+     "url": "https://www.dlffoundation.in/partner-with-us",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NOT ELIGIBLE (no grant route)",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 5. DLF Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "bharti_foundation",
+   "name": "Bharti Foundation (Airtel)",
+   "group": "foundation",
+   "route_state": "no_route",
+   "how_to_apply": "Bharti Airtel primarily channels CSR funds to Bharti Foundation to implement its own programs; neither Bharti Airtel nor Bharti Foundation provides an open grant application channel for external NGOs.",
+   "deadline": "none stated",
+   "focus_areas": "Education (Satya Bharti Schools), healthcare, sanitation, livelihood",
+   "geography": "Rural pockets across India (Punjab, Rajasthan, Haryana, UP, etc.)",
+   "eligibility": "not stated",
+   "notes": "Checked Bharti Airtel CSR Policy and Bharti Foundation site (bhartiairtelfoundation.org/partner-with-us). The foundation solicits donations and corporate partnerships rather than funding external NGOs.",
+   "quote": "Bharti Airtel will primarily support the CSR activities, permitted under the Companies Act, 2013 and rules made thereunder, undertaken by the Bharti Foundation.",
+   "urls": [
+    {
+     "url": "https://assets.airtel.in/teams/simplycms/web/docs/Bharti_Airtel-Updated_CSR_Policy_June2021.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 18. Bharti Foundation (Airtel)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "tata_trusts",
+   "name": "Tata Trusts",
+   "group": "foundation",
+   "route_state": "open_portal",
+   "how_to_apply": "Eligible institutions register and submit their details/proposals through the online grant management portal at tatatrusts.fluxx.io.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, nutrition, education, water, sanitation and hygiene, and urban and rural livelihoods",
+   "geography": "Pan-India",
+   "eligibility": "Registered Society, Trust, or Section 8 Company; valid PAN card; valid Section 12AA/12A registration certifying charitable purpose",
+   "notes": "Tata Trusts maintains an open grant management portal on Fluxx for institutions and non-profits seeking grants.",
+   "quote": "If you meet all the above criteria and would like to move to the next step of applying for a grant, please click here to register your organisation on our grant management interface and share your details.",
+   "urls": [
+    {
+     "url": "https://www.tatatrusts.org/join-us/opportunities-for-grantees",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://tatatrusts.fluxx.io/",
+     "role": "form",
+     "kind": "page",
+     "public": false
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 9. Tata Trusts",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "infosys_foundation",
+   "name": "Infosys Foundation",
+   "group": "foundation",
+   "route_state": "open_portal",
+   "how_to_apply": "NGOs register and submit project proposal requests directly through the Infosys CSR Grant Application portal.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, education, rural development, destitute care, art and culture",
+   "geography": "Pan-India",
+   "eligibility": "Registered NGO/entity with PAN, 12A/80G, SPOC details, organizational credentials, and past funder details",
+   "notes": "Infosys Foundation operates an online proposal management system for NGOs powered by SoulAce S2 platform.",
+   "quote": "To enable you to register and access the CSR Grant Application. To enable you to directly submit proposal requests on this platform.",
+   "urls": [
+    {
+     "url": "https://infosys-foundation-grant.s2platform.co/",
+     "role": "route_page",
+     "kind": "page",
+     "public": false
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX (long odds)",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 8. Infosys Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "wipro_foundation",
+   "name": "Wipro Foundation",
+   "group": "foundation",
+   "route_state": "open_portal",
+   "how_to_apply": "Non-profit organizations register on the grants portal and fill out the online application form for specific domain grants (such as Access to Education).",
+   "deadline": "none stated (active application forms online)",
+   "focus_areas": "Education, Primary Healthcare, Ecology, Disaster Response, and Cities & Public Spaces",
+   "geography": "Pan-India (healthcare prioritized near Wipro proximate locations)",
+   "eligibility": "Should be a registered non-profit organization, meeting statutory obligations such as 80G, 12A, along with a minimum of 3 years of work experience in the field",
+   "notes": "Grant portal offers open registration at /register/ and active domain application forms including /access-to-education-2026-application-form/.",
+   "quote": "Choose from the domains below and apply for Wipro Foundation Grants.",
+   "urls": [
+    {
+     "url": "https://www.wiprofoundation.org/wipro-grants/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.wiprofoundation.org/access-to-education-2026-application-form/",
+     "role": "form",
+     "kind": "page",
+     "public": false
+    }
+   ],
+   "ches_verdict": "APPLY WITH FIX (window closed; subscribe to alert)",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 14. Wipro Foundation (healthcare grants)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "mahindra",
+   "name": "Mahindra (K.C. Mahindra Education Trust / Mahindra Rise CSR)",
+   "group": "foundation",
+   "route_state": "open_portal",
+   "how_to_apply": "NGOs register and create an account via the 'Signup as NGO' link on the unified Mahindra Group CSR portal (mGrant) to submit project proposals.",
+   "deadline": "none stated",
+   "focus_areas": "Education (Nanhi Kali, scholarships), environment/greening, healthcare, women empowerment, rural development",
+   "geography": "Pan-India",
+   "eligibility": "Registered non-profit (Society, Trust, or Section 8 Company) with valid 12A, 80G, and MCA CSR-1 registration",
+   "notes": "Mahindra operates an active mGrant unified portal for NGO registration and grant proposals.",
+   "quote": "Welcome to the unified CSR portal of the Mahindra Group. Log In. Forget Password? Signup as NGO.",
+   "urls": [
+    {
+     "url": "https://mahindra.mgrant.in/",
+     "role": "route_page",
+     "kind": "page",
+     "public": false
+    },
+    {
+     "url": "https://mahindra.mgrant.in/#/login",
+     "role": "form",
+     "kind": "page",
+     "public": false
+    }
+   ],
+   "ches_verdict": "LOW PRIORITY / UNCLEAR",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 7. Mahindra Group (mGrant portal)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "itc_limited",
+   "name": "ITC Limited",
+   "group": "private",
+   "route_state": "no_route",
+   "how_to_apply": "No open application form, portal, or proposal submission channel exists; CSR programs are planned internally by the Corporate Management Committee and implemented through company personnel or designated trusts.",
+   "deadline": "none stated",
+   "focus_areas": "Sustainable livelihoods, water stewardship, afforestation, climate smart agriculture, primary education, healthcare and sanitation (Mission Sunehra Kal)",
+   "geography": "Catchment areas of manufacturing units, agri-business operations, and paperboard divisions across India",
+   "eligibility": "not stated",
+   "notes": "Checked CSR Policy and sustainability portal. RFP section only hosts RFPs for independent Impact Assessment studies, not project funding.",
+   "quote": "The Company's CSR Programmes will be implemented through (i) Company personnel, or (ii) external implementing agencies, or (iii) ITC Trusts",
+   "urls": [
+    {
+     "url": "https://itcportal.com/about-itc/itc-policies/csr-policy.html",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 19. ITC",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "bajaj_finserv_bajaj_group_csr",
+   "name": "Bajaj Finserv / Bajaj Group CSR",
+   "group": "private",
+   "route_state": "no_route",
+   "how_to_apply": "Proposals are internally screened and evaluated by the CSR Team and Steering Committee; no open public submission form or portal is provided.",
+   "deadline": "none stated",
+   "focus_areas": "Youth skilling and employability (Bajaj Beyond), healthcare, education, livelihood, social development",
+   "geography": "Pan-India (focus on Maharashtra, Pune, and plant/office locations)",
+   "eligibility": "not stated",
+   "notes": "Reviewed Bajaj Finserv CSR Policy PDF and corporate websites. No open proposal channel or grant application form for external NGOs.",
+   "quote": "All proposals under CSR activity would be first referred to the CSR Team. After evaluation, CSR Team may put forward the proposals of CSR along with their comments to the Steering Committee.",
+   "urls": [
+    {
+     "url": "https://cms-assets.bajajfinserv.in/is/content/bajajfinance/miscellaneous-csr-policy-21pdf-1?scl=1&fmt=pdf",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 20. Bajaj group",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "hdfc_bank_parivartan",
+   "name": "HDFC Bank Parivartan",
+   "group": "bank",
+   "route_state": "open_portal",
+   "how_to_apply": "NGOs complete the online Level-1 due diligence form on the Parivartan360 portal by entering their CSR-1 number and uploading statutory registration documents.",
+   "deadline": "none stated",
+   "focus_areas": "Rural development, education, skill training and livelihood, healthcare and hygiene, financial literacy",
+   "geography": "Pan-India",
+   "eligibility": "Valid CSR-1 certificate, Registration Certificate, MOA/AOA/Trust Deed, PAN, 12A, 80G, Darpan Registration Certificate, Board Member Profiles, and last 2 Board meeting minutes",
+   "notes": "Dedicated HDFC Bank Parivartan NGO due-diligence and onboarding portal for non-profit partners.",
+   "quote": "Welcome to the HDFC Bank Parivartan NGO Portal. Please complete the Level-1 form to start the due-diligence process.",
+   "urls": [
+    {
+     "url": "https://parivartan360.powerappsportals.com/",
+     "role": "route_page",
+     "kind": "page",
+     "public": false
+    }
+   ],
+   "ches_verdict": "APPLY NOW (Level 1)",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-open-routes.md: 6. HDFC Bank Parivartan (Parivartan360 portal)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  },
+  {
+   "id": "sbi_foundation",
+   "name": "SBI Foundation",
+   "group": "bank",
+   "route_state": "call_with_deadline",
+   "how_to_apply": "Download the RFP document from the portal and submit the technical and financial proposal via email to the scheme-specific address (e.g. gramsevarfp@sbifoundation.co.in) before the closing deadline.",
+   "deadline": "23rd October 2026 (for Gram Seva RFP cycle; other periodic RFP deadlines stated per call)",
+   "focus_areas": "Rural development (SBI Gram Seva), livelihoods (LEAP), environment & conservation (CONSERW), healthcare, education",
+   "geography": "Specified districts across India as listed in each RFP document",
+   "eligibility": "Registered Society, Trust, or Section 8 Company with minimum 3 years operational experience, valid 12A and 80G registrations, and annual turnover/expenditure thresholds stated in the RFP",
+   "notes": "Active RFPs regularly published on sbifoundation.in; proposals submitted via email to dedicated scheme addresses.",
+   "quote": "this Request for Proposal (RFP) is to invite potential grantees with a proven track record in the field of Integrated Rural Development",
+   "urls": [
+    {
+     "url": "https://sbifoundation.in/Request-for-Proposals",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://www.samsstc.com/Uploads/Rfp/RfpDocuments/RfpDocuments_748e5297dd5a4c1e993909d56914d282.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "",
+   "ches_state": "none",
+   "verified": {
+    "state": "yes",
+    "how": "RFP page and document read (Gram Seva, closed 23 Oct 2026)",
+    "date": "2026-11"
+   },
+   "source": "all.jsonl (scan row; no deep-read section)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "annual_rfp"
+  },
+  {
+   "id": "icici_foundation",
+   "name": "ICICI Foundation",
+   "group": "bank",
+   "route_state": "no_route",
+   "how_to_apply": "No open CSR application portal or proposal submission route is provided; ICICI Foundation implements projects directly or in strategic collaborations.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare, environment & ecology, livelihood, community development, and research & innovation",
+   "geography": "Pan-India",
+   "eligibility": "not stated",
+   "notes": "Checked homepage, program pages, and contact section. General contact provided via info@icicifoundation.org, but no mechanism to apply for CSR grants.",
+   "quote": "Promoting inclusive growth through strategic collaborations and thoughtful interventions in healthcare, environment & ecology, livelihood, community development and research & innovation.",
+   "urls": [
+    {
+     "url": "https://www.icicifoundation.org/home",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 21. ICICI Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "axis_bank_foundation",
+   "name": "Axis Bank Foundation",
+   "group": "bank",
+   "route_state": "no_route",
+   "how_to_apply": "No open grant application portal or call for proposals is available; the foundation selects reputed NGO partners strategically for its sustainable livelihoods program.",
+   "deadline": "none stated",
+   "focus_areas": "Sustainable livelihoods (small and marginal farmers, landless, unemployed youth, women empowerment, people with disability)",
+   "geography": "Pan-India rural communities",
+   "eligibility": "not stated",
+   "notes": "Checked programs, partners, and contact info (foundation@axis.bank.in). No application form or open proposal route found.",
+   "quote": "The Foundation thrive on strategic and robust partnerships with reputed NGOs working at the grassroot level.",
+   "urls": [
+    {
+     "url": "https://www.axisbankfoundation.org/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 22. Axis Bank Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "larsen_toubro",
+   "name": "Larsen & Toubro (L&T CSR)",
+   "group": "private",
+   "route_state": "no_route",
+   "how_to_apply": "No public portal or open proposal form exists; L&T identifies and selects partner NGOs through internal due diligence aligned with its annual CSR plan.",
+   "deadline": "none stated",
+   "focus_areas": "Water & sanitation, education, healthcare & environment, skill development",
+   "geography": "Pan-India (communities around project and manufacturing locations)",
+   "eligibility": "not stated",
+   "notes": "Reviewed CSR Policy Framework PDF and sustainability sections. Partner selection is done through internal due diligence without an open submission route.",
+   "quote": "The mode of implementation of CSR programmes will include a combination of direct implementation and / or through partners such as NGOs, Trusts, academic institutions, business associates, registered societies etc.",
+   "urls": [
+    {
+     "url": "https://investors.larsentoubro.com/upload/ListingCompliance/CSR%20Policy%20Framework.pdf",
+     "role": "route_page",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 23. L&T",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "adani_foundation",
+   "name": "Adani Foundation",
+   "group": "foundation",
+   "route_state": "no_route",
+   "how_to_apply": "No open grant application portal or proposal submission route exists; projects are executed internally or through established strategic partnerships.",
+   "deadline": "none stated",
+   "focus_areas": "Education, Health and Nutrition, Sustainable Livelihoods, Climate Action, Community Development",
+   "geography": "Areas around Adani operational sites across India",
+   "eligibility": "not stated",
+   "notes": "Checked impact themes, governance, careers, and contact us page (adaniact@adanifoundation.com). No open proposal application form or RFP portal found.",
+   "quote": "Adani Corporate House, Shantigram, SG Highway, Khodiyar, Daskroi, Ahmedabad – 382421, Gujarat ... Mail : adaniact@adanifoundation.com",
+   "urls": [
+    {
+     "url": "https://www.adanifoundation.org/contact-us",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "NO",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 24. Adani Foundation",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "reliance_foundation",
+   "name": "Reliance Foundation",
+   "group": "foundation",
+   "route_state": "call_with_deadline",
+   "how_to_apply": "Non-profit organizations apply for active grant calls (such as the SheConnects Digital Accelerator) by submitting an online application pitch through the designated foundation portal before the call deadline.",
+   "deadline": "04th September 2026 (for SheConnects Round 2; other thematic calls published periodically)",
+   "focus_areas": "Women's digital inclusion, rural transformation, education, health, sports for development, disaster management",
+   "geography": "Pan-India",
+   "eligibility": "Registered non-profit or eligible institution with proven track record in relevant thematic area; proposals must meet specific eligibility criteria outlined in the RFA document",
+   "notes": "Reliance Foundation floats specific RFAs/grant accelerator calls with fixed deadlines and portals, alongside its student scholarship programs.",
+   "quote": "To submit an application, please review and respond to the questions below in the submission form SheConnects Digital Accelerator India link. Please submit your application before/by 04th September 2026",
+   "urls": [
+    {
+     "url": "https://sheconnectsdigitalaccelerator.reliancefoundation.org/portal",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://sheconnectsdigitalaccelerator.reliancefoundation.org/assets/sheconnects/docs/SheConnects-RFA-Round2.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "all.jsonl (scan row; no deep-read section)",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "apollo_tyres_foundation",
+   "name": "Apollo Tyres Foundation",
+   "group": "foundation",
+   "route_state": "no_route",
+   "how_to_apply": "No open grant application portal, RFP, or proposal submission route is hosted on the corporate website; programs are planned and executed internally through the Apollo Tyres Foundation and Taru Foundation.",
+   "deadline": "none stated",
+   "focus_areas": "Healthcare for Trucking Community, Environment Conservation (solid waste, watershed, afforestation), Livelihood for rural women, Road Safety, local initiatives",
+   "geography": "Trucking transshipment hubs across India and 35-45 km radius around manufacturing plants (Kerala, Gujarat, Tamil Nadu, Andhra Pradesh)",
+   "eligibility": "not stated",
+   "notes": "Checked CSR overview, policy documents, and initiatives. No application form or submission link found for external NGOs.",
+   "quote": "The implementation of these initiatives is managed through the Apollo Tyres Foundation, which was established in 2008. The Company emphasises the importance of aligning its initiatives with Sustainable Development Goal 17: Partnership for the Goals.",
+   "urls": [
+    {
+     "url": "https://corporate.apollotyres.com/sustainability-and-ethics/community-development-csr/",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    }
+   ],
+   "ches_verdict": "LONG SHOT",
+   "ches_state": "none",
+   "verified": {
+    "state": "no",
+    "how": "seed only, not yet re-read",
+    "date": ""
+   },
+   "source": "deep-read-closed-routes.md: 25. Apollo Tyres",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "none"
+  },
+  {
+   "id": "igl",
+   "name": "Indraprastha Gas Limited (IGL)",
+   "group": "psu",
+   "route_state": "open_form",
+   "how_to_apply": "Email csr@igl.co.in the filled CSR application form (FY 2026-27 PDF) with 18 documents; hard copy (signed, sealed, every page stamped) within 10 days of the email.",
+   "deadline": "none stated (rolling)",
+   "focus_areas": "Schedule VII; mainly health, education, environment, women and underprivileged; CNG drivers",
+   "geography": "Around IGL operating areas (Delhi-NCR and its licensed cities)",
+   "eligibility": "Registered NGO with 12A and 80G; documents per the form checklist",
+   "notes": "IGL's own notice (CSR_alert.jpg) warns of fraudsters using its name; genuine routes only via direct engagement. Online form at iglonline.net/csr still shows older cost years.",
+   "quote": "CSR Application Form 26-27: cost years 2026-27 to 2028-29, 18 documents (context/igl-csr/00 IGL document checklist.md)",
+   "urls": [
+    {
+     "url": "https://www.iglonline.net/csr",
+     "role": "route_page",
+     "kind": "page",
+     "public": true
+    },
+    {
+     "url": "https://iglonline.net/uploads/files/CSR_Application_Form_26_27.pdf",
+     "role": "form",
+     "kind": "pdf",
+     "public": true
+    }
+   ],
+   "ches_verdict": "APPLIED",
+   "ches_state": "applied",
+   "verified": {
+    "state": "yes",
+    "how": "form PDF and page read 19 Nov 2026 (context/igl-csr)",
+    "date": "2026-11"
+   },
+   "source": "context/igl-csr/00 IGL document checklist.md",
+   "watch": {
+    "enabled": true,
+    "cadence_days": 7
+   },
+   "cycle": "rolling"
+  }
+ ]
+}

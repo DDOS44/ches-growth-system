@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Haryana eProc",
+  "base": "https://etenders.hry.nic.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Haryana",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Delhi eProc",
+  "base": "https://govtprocurement.delhi.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Delhi",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Rajasthan eProc",
+  "base": "https://eproc.rajasthan.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Rajasthan",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Punjab eProc",
+  "base": "https://eproc.punjab.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Punjab",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Chandigarh eProc",
+  "base": "https://etenders.chd.nic.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Chandigarh",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Uttarakhand eProc",
+  "base": "https://uktenders.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Uttarakhand",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Himachal eProc",
+  "base": "https://hptenders.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Himachal Pradesh",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "UP eProc",
+  "base": "https://etender.up.nic.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Uttar Pradesh",
+  "cadence": "twice_weekly",
+  "note": "17 Nov: looped on redirect; kept to test, CPPP State tab is the fallback (not built) | 20 Nov probe: org list timed out after 40 s with 0 bytes (curl_cffi, Chrome fingerprint). Retired until a working route is found; UP via CPPP State tab (not built).",
+  "retired": true
+ },
+ {
+  "name": "J&K eProc",
+  "base": "https://jktenders.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Jammu and Kashmir",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "Ladakh eProc",
+  "base": "https://tenders.ladakh.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Ladakh",
+  "cadence": "twice_weekly",
+  "retired": true,
+  "note": "21 Nov: Ladakh is outside the footprint (the operator); every row would be filtered as tier 3."
+ },
+ {
+  "name": "Madhya Pradesh eProc",
+  "base": "https://mptenders.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Madhya Pradesh",
+  "cadence": "twice_weekly",
+  "retired": true,
+  "note": "20 Nov probe: org list timed out after 40 s with 0 bytes (curl_cffi, Chrome fingerprint). Retired until a working route is found; UP via CPPP State tab (not built)."
+ },
+ {
+  "name": "Jharkhand eProc",
+  "base": "https://jharkhandtenders.gov.in",
+  "kind": "eproc",
+  "reader": "gepnic",
+  "region": "Jharkhand",
+  "cadence": "twice_weekly"
+ },
+ {
+  "name": "CPPP",
+  "base": "https://eprocure.gov.in/cppp",
+  "kind": "eproc",
+  "reader": "cppp",
+  "region": "",
+  "cadence": "twice_weekly",
+  "retired": true,
+  "note": "NOT BUILT (round 2): list API encrypted, needs a browser reader in a child; parked, see notepad"
+ },
+ {
+  "name": "Rajasthan SPPP",
+  "base": "https://sppp.rajasthan.gov.in",
+  "list_url": "https://sppp.rajasthan.gov.in/bidlist.php",
+  "kind": "eproc",
+  "reader": "sppp",
+  "region": "Rajasthan",
+  "cadence": "twice_weekly",
+  "added": "2026-12-02 round 7 item 6: the list page opens without a captcha (the Search form is the captcha one)"
+ }
+]
