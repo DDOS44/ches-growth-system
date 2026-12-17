@@ -16,6 +16,8 @@ Read `docs/02-cold-email-pipeline.md` once for the map and `docs/03-campaign-les
 | 10 to 11 Run, archive, delete | `cold-email-reply-and-bounce-ops` | Backup verified before any delete |
 | 12 Analyse | `campaign-analysis` | Counts pulled from Instantly, unit = people |
 
+The first-aid and fire training campaign for factories (T1) reuses these stages with a different buyer, list and copy: see `factory-training-campaign`.
+
 ## Order of importance
 
 Who you write to (ICP) > what you write (copy) > whether it lands (deliverability) > how many (volume). Never add volume to fix a list or deliverability problem.

@@ -17,7 +17,7 @@ Check every REQUIRED file exists and parses (JSON loads, CSV opens) before you c
 | `data/void-companies.json`, `data/bad-domains.json` | REQUIRED before any send | filters | `CHES_HOME/data/` |
 | `data/CHES-ALL-LEADS.csv` | Optional | master lead list | `CHES_HOME/data/` |
 | `data/replies-log.csv`, `replies-state.json`, `late-reply-state.json`, `scheduled-releases.json`, `probe-*.json`, `*-campaign-ids.json` | Optional (needed to continue the reply desk without repeating) | reply desk, probe, campaigns | `CHES_HOME/data/` |
-| `data/ches-training-leads-*.csv` | Optional | the first-aid and fire-training campaign | `CHES_HOME/data/` |
+| `data/training/` (safe and catch-all lead CSVs, company list, qualified people, reveal shortlist, free scan, raw Apollo pulls) | Optional | the first-aid and fire-training campaign (`skills/factory-training-campaign`); the shortlist holds about 1,236 more people to reveal | `CHES_HOME/data/training/` |
 | `data/archive/` (Instantly exports of the sent campaigns) | Optional but advised | late-reply watch, analysis | `CHES_HOME/data/archive/` |
 | `radar/csr-company-scan/` | Optional | company CSR-route list | `RADAR_CSR_SCAN` |
 | `radar/state/` (the live radar's `state.json`, last run) | Optional, advised on a move | avoids re-sending old leads | `radar/data/` |

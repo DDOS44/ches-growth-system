@@ -9,7 +9,7 @@ A daily finder of tenders, EoIs, RFPs, NGO calls, company CSR routes and schemes
 | `tradar/` | the program (run, fetch, judge, rules, render, send) |
 | `tradar/gemini.py` | the one place a model is called (name is historical; `RADAR_LLM=claude` is the default) |
 | `config/` | sources, portals, schemes, company routes, hand list, flags |
-| `tests/` | 524 tests, including the real incidents; they run against a synthetic facts file |
+| `tests/` | 533 tests, including the real incidents; they run against a synthetic facts file |
 | `tools/` | `setup_radar.py`, `run_tests.py`, `run_radar.py`, `install_schedule.py`, `handlist_probe.py` and others |
 | `RULES.md` | every rule, in precedence order, with the test that guards it |
 | `PROMPTS.md` | the standard every model prompt follows |
@@ -22,7 +22,7 @@ Full steps are in `../ONBOARDING.md`. In short: `python3 tools/setup_radar.py` (
 
 ## Environment variables
 
-`RADAR_LLM` (claude by default), `RADAR_CLAUDE`, `RADAR_CLAUDE_FLAGS`, `RADAR_CLAUDE_LOW`/`MEDIUM`/`HIGH`/`XHIGH` (model per level), `CHES_FACTS_FILE`, `RADAR_WA_URL`, `RADAR_WA_JID`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `RADAR_CSR_SCAN`, `RADAR_SEED_SOURCE`, `RADAR_NODE_DIR`. All are read from `~/.radar.env`.
+`RADAR_LLM` (claude by default), `RADAR_CLAUDE`, `RADAR_CLAUDE_FLAGS`, `RADAR_NOTIFY` (email, telegram, whatsapp, or a list; empty keeps the old order) with `RADAR_SMTP_USER`, `RADAR_SMTP_PASS`, `RADAR_MAIL_TO`, `RADAR_SMTP_HOST`, `RADAR_SMTP_PORT` for email, `RADAR_CLAUDE_LOW`/`MEDIUM`/`HIGH`/`XHIGH` (model per level), `CHES_FACTS_FILE`, `RADAR_WA_URL`, `RADAR_WA_JID`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `RADAR_CSR_SCAN`, `RADAR_SEED_SOURCE`, `RADAR_NODE_DIR`. All are read from `~/.radar.env`.
 
 ## Safe by default
 

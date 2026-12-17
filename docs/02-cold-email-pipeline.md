@@ -127,4 +127,4 @@ Unit of analysis = **people**, not sends. Pull everything read-only (`analysis/p
 
 ## Re-pointing the engine
 
-The same pipeline re-targets by changing steps 1 to 2 and the copy. CHES's factory first-aid and fire-safety training campaign changed the ICP (factories with 50 to 500 workers in NCR), the list source, and the offer; nothing else.
+The same pipeline re-targets by changing steps 1 to 2 and the copy. CHES's factory first-aid and fire-safety training campaign changed the ICP (factories with 50 to 500 workers in NCR), the list source, and the offer; nothing else. The full method for that campaign, including how to find far more factory leads, is `skills/factory-training-campaign`.

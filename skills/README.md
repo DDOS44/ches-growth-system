@@ -11,4 +11,5 @@ Install for Claude Code with `cp -r skills/* ~/.claude/skills/` (or keep them in
 | `cold-email-campaign-build` | copy, Instantly build, audit, probe, launch |
 | `cold-email-reply-and-bounce-ops` | replies, bounce guard, archive and deletion |
 | `campaign-analysis` | the Sunday review; is B truly better than A |
+| `factory-training-campaign` | the first-aid and fire training campaign (T1) to factories, and finding more factory leads with the same method |
 | `linkedin-playbook` | LinkedIn planning, drafts, safe reading; claude prepares, a person clicks |
